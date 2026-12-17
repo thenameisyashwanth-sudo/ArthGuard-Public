@@ -1,0 +1,4067 @@
+[
+  {
+    "case_id": "cal-amt-01",
+    "split": "calibration",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Selected hostel residents receive a monthly mess allowance of Rs. 3,500.",
+    "target_text": "தேர்ந்தெடுக்கப்பட்ட விடுதி மாணவர்களுக்கு மாத உணவு உதவித்தொகையாக ரூ. 1,500 வழங்கப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.047619,
+      "char_3gram": 0.014184,
+      "param2_cosine": 0.817975
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "3500 INR",
+        "target_value": "1500 INR",
+        "explanation": "Comparable financial amount differs (3500 INR vs 1500 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-amt-02",
+    "split": "calibration",
+    "category": "amount",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "தேர்வு விண்ணப்பக் கட்டணம் ரூ. 750 ஆகும்.",
+    "target_text": "The examination application fee is Rs. 250.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.873908
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "750 INR",
+        "target_value": "250 INR",
+        "explanation": "Comparable financial amount differs (750 INR vs 250 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-amt-03",
+    "split": "calibration",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Maternal nutrition support under the state clinic scheme is INR 6,000.",
+    "target_text": "Maternal nutrition support under the state clinic scheme is INR 12,000.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.846154,
+      "char_3gram": 0.9,
+      "param2_cosine": 0.926654
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "6000 INR",
+        "target_value": "12000 INR",
+        "explanation": "Comparable financial amount differs (6000 INR vs 12000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-amt-04",
+    "split": "calibration",
+    "category": "amount",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "மருத்துவ காப்பீட்டு உச்சவரம்பு ஆண்டுக்கு ரூ. 5 லட்சம் ஆகும்.",
+    "target_text": "மருத்துவ காப்பீட்டு உச்சவரம்பு ஆண்டுக்கு ரூ. 2 லட்சம் ஆகும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.777778,
+      "char_3gram": 0.896552,
+      "param2_cosine": 0.909559
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "500000 INR",
+        "target_value": "200000 INR",
+        "explanation": "Comparable financial amount differs (500000 INR vs 200000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-amt-05",
+    "split": "calibration",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Violation of helmet safety rules carries a fine of fifty thousand rupees.",
+    "target_text": "தலைக்கவச விதிமீறலுக்கு ஐயாயிரம் ரூபாய் அபராதம் விதிக்கப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.888558
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "cal-dt-01",
+    "split": "calibration",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Online counselling registration closes on July 24, 2027.",
+    "target_text": "இணையவழி கலந்தாய்வு பதிவு ஜூலை 14, 2027 அன்று முடிவடைகிறது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.066667,
+      "char_3gram": 0.040404,
+      "param2_cosine": 0.842438
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-07-24",
+        "target_value": "2027-07-14",
+        "explanation": "Comparable date differs (2027-07-24 vs 2027-07-14); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-dt-02",
+    "split": "calibration",
+    "category": "date",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "நுழைவுச்சீட்டு அக்டோபர் 12, 2027 முதல் பதிவிறக்கம் செய்யலாம்.",
+    "target_text": "Admit cards can be downloaded from October 20, 2027.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.066667,
+      "char_3gram": 0.03,
+      "param2_cosine": 0.855512
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-10-12",
+        "target_value": "2027-10-20",
+        "explanation": "Comparable date differs (2027-10-12 vs 2027-10-20); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-dt-03",
+    "split": "calibration",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Pension renewal verification must be completed by 2027-03-31.",
+    "target_text": "Pension renewal verification must be completed by 2027-04-15.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.666667,
+      "char_3gram": 0.866667,
+      "param2_cosine": 0.946394
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-03-31",
+        "target_value": "2027-04-15",
+        "explanation": "Comparable date differs (2027-03-31 vs 2027-04-15); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-dt-04",
+    "split": "calibration",
+    "category": "date",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "இலவச தடுப்பூசி முகாம் மே 18 அன்று நடைபெறும்.",
+    "target_text": "இலவச தடுப்பூசி முகாம் மே 28 அன்று நடைபெறும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.75,
+      "char_3gram": 0.863636,
+      "param2_cosine": 0.959242
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "May 18",
+        "target_value": "May 28",
+        "explanation": "Comparable date differs (May 18 vs May 28); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-dt-05",
+    "split": "calibration",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Flood preparedness inspection starts on 10.09.2027.",
+    "target_text": "வெள்ளத் தடுப்பு ஆய்வு செப்டம்பர் 20, 2027 அன்று தொடங்கும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.066667,
+      "char_3gram": 0.030928,
+      "param2_cosine": 0.852686
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": null,
+        "target_value": "2027-09-20",
+        "explanation": "Only one side specifies an explicit date; review manually to check whether a deadline or date was omitted.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-num-01",
+    "split": "calibration",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Thirty percent of seats are reserved for government school graduates.",
+    "target_text": "அரசுப் பள்ளி மாணவர்களுக்கு 20 சதவீதம் இடங்கள் ஒதுக்கப்பட்டுள்ளன.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.855644
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": null,
+        "target_value": "20%",
+        "explanation": "Multiple numerical values or single-sided figures detected; manual review required to confirm alignment context.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-num-02",
+    "split": "calibration",
+    "category": "number",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "மொத்த காலிப் பணியிடங்களின் எண்ணிக்கை 450 ஆகும்.",
+    "target_text": "The total number of vacancies notified is 350.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.798932
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "450",
+        "target_value": null,
+        "explanation": "Multiple numerical values or single-sided figures detected; manual review required to confirm alignment context.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-num-03",
+    "split": "calibration",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Applicants must maintain at least 80% attendance during the semester.",
+    "target_text": "Applicants must maintain at least 75% attendance during the semester.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.818182,
+      "char_3gram": 0.878788,
+      "param2_cosine": 0.879381
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "80%",
+        "target_value": "75%",
+        "explanation": "Comparable numerical value differs (80% vs 75%); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-num-04",
+    "split": "calibration",
+    "category": "number",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "நடமாடும் மருத்துவப் பிரிவு 15 கிலோமீட்டர் சுற்றளவில் சேவை வழங்கும்.",
+    "target_text": "நடமாடும் மருத்துவப் பிரிவு 10 கிலோமீட்டர் சுற்றளவில் சேவை வழங்கும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.777778,
+      "char_3gram": 0.907692,
+      "param2_cosine": 0.918815
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "15000 m",
+        "target_value": "10000 m",
+        "explanation": "Comparable numerical value differs (15000 m vs 10000 m); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-num-05",
+    "split": "calibration",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Emergency shelter rations provide 5 kg of rice per household.",
+    "target_text": "அவசர நிவாரணமாக ஒரு குடும்பத்திற்கு 10 கிலோ அரிசி வழங்கப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.818421
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "5000 g",
+        "target_value": "10000 g",
+        "explanation": "Comparable numerical value differs (5000 g vs 10000 g); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-elig-01",
+    "split": "calibration",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Part-time diploma students are not eligible for this state stipend.",
+    "target_text": "பகுதி நேர பட்டயப் படிப்பு மாணவர்கள் இந்த மாநில உதவித்தொகைக்கு தகுதியுடையவர்கள்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.853662
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "are not eligible",
+        "target_value": "தகுதியுடையவர்",
+        "explanation": "Comparable eligibility polarity conflicts (are not eligible vs தகுதியுடையவர்); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-elig-02",
+    "split": "calibration",
+    "category": "eligibility",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "விவசாயக் கடன் தள்ளுபடிக்கு சிறு விவசாயிகள் தகுதியுடையவர்கள்.",
+    "target_text": "Small farmers are ineligible for the agricultural loan waiver.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.897087
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "தகுதியுடையவர்",
+        "target_value": "ineligible",
+        "explanation": "Comparable eligibility polarity conflicts (தகுதியுடையவர் vs ineligible); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-elig-03",
+    "split": "calibration",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Temporary contract staff are permitted to apply for internal promotion.",
+    "target_text": "Temporary contract staff are barred from applying for internal promotion.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.538462,
+      "char_3gram": 0.630952,
+      "param2_cosine": 0.897058
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "permitted to apply",
+        "target_value": "barred from applying",
+        "explanation": "Comparable eligibility polarity conflicts (permitted to apply vs barred from applying); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-elig-04",
+    "split": "calibration",
+    "category": "eligibility",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "மாநிலத்திற்கு வெளியே படித்த மாணவர்கள் கலந்தாய்வில் பங்கேற்க தகுதியற்றவர்கள்.",
+    "target_text": "மாநிலத்திற்கு வெளியே படித்த மாணவர்கள் கலந்தாய்வில் பங்கேற்க தகுதியுடையவர்கள்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.75,
+      "char_3gram": 0.849315,
+      "param2_cosine": 0.962808
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "தகுதியற்றவர்",
+        "target_value": "தகுதியுடையவர்",
+        "explanation": "Comparable eligibility polarity conflicts (தகுதியற்றவர் vs தகுதியுடையவர்); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-elig-05",
+    "split": "calibration",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Only uninsured households are covered under the free surgery scheme.",
+    "target_text": "காப்பீடு உள்ள குடும்பங்களும் இலவச அறுவை சிகிச்சை திட்டத்தின் கீழ் பயன் பெறலாம்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.874026
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "cal-eq-01",
+    "split": "calibration",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "The annual book grant is Rs. 4,500 per student.",
+    "target_text": "மாணவர் ஒருவருக்கு வருடாந்திர புத்தக உதவித்தொகை ₹4,500 ஆகும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.125,
+      "char_3gram": 0.054348,
+      "param2_cosine": 0.958092
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "cal-eq-02",
+    "split": "calibration",
+    "category": "equivalent",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "சான்றிதழ் சரிபார்ப்பு ஆகஸ்ட் 19, 2027 அன்று நடைபெறும்.",
+    "target_text": "Certificate verification will take place on 19th August, 2027.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.066667,
+      "char_3gram": 0.040816,
+      "param2_cosine": 0.944917
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "cal-eq-03",
+    "split": "calibration",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Written examination duration is 3 hours.",
+    "target_text": "Written examination duration is 3 hrs.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.714286,
+      "char_3gram": 0.828571,
+      "param2_cosine": 0.997022
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "cal-eq-04",
+    "split": "calibration",
+    "category": "equivalent",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "மூத்த குடிமக்கள் மாத ஓய்வூதியம் ரூ. 1,200 பெறத் தகுதியுடையவர்கள்.",
+    "target_text": "மூத்த குடிமக்கள் மாத ஓய்வூதியம் 1,200 ரூபாய் பெறத் தகுதியானவர்கள்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.636364,
+      "char_3gram": 0.685714,
+      "param2_cosine": 0.996266
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "cal-eq-05",
+    "split": "calibration",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Do not ignore cyclone warning sirens near coastal wards.",
+    "target_text": "கடலோரப் பகுதிகளில் புயல் எச்சரிக்கை ஒலியைப் புறக்கணிக்க வேண்டாம்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.931108
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "cal-eq-06",
+    "split": "calibration",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Primary health centres dispense COVID-19 booster doses free of cost.",
+    "target_text": "ஆரம்ப சுகாதார நிலையங்களில் கோவிட்-19 பூஸ்டர் தடுப்பூசி இலவசமாக வழங்கப்படுகிறது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.052632,
+      "char_3gram": 0.014925,
+      "param2_cosine": 0.926429
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "cal-eq-07",
+    "split": "calibration",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "The Chola dynasty expanded maritime trade across 1,200 km of coastline.",
+    "target_text": "சோழப் பேரரசு 1,200 கிலோமீட்டர் கடற்கரையில் கடல் வணிகத்தை விரிவுபடுத்தியது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.105263,
+      "char_3gram": 0.03876,
+      "param2_cosine": 0.92759
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "cal-eq-08",
+    "split": "calibration",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Library reading rooms remain open from 9 AM to 8 PM on weekdays.",
+    "target_text": "நூலக வாசிப்பு அறைகள் வார நாட்களில் காலை 9 மணி முதல் இரவு 8 மணி வரை திறந்திருக்கும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.083333,
+      "char_3gram": 0.015038,
+      "param2_cosine": 0.954206
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "9; 8",
+        "target_value": "9 hours; 8 hours",
+        "explanation": "Multiple numerical values or single-sided figures detected; manual review required to confirm alignment context.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-amb-01",
+    "split": "calibration",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Provisional merit list will be published on 06/07/2027.",
+    "target_text": "தற்காலிக தரவரிசைப் பட்டியல் ஜூலை 6, 2027 அன்று வெளியிடப்படும்.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.058824,
+      "char_3gram": 0.028302,
+      "param2_cosine": 0.817496
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "ambiguous:06/07/2027",
+        "target_value": "2027-07-06",
+        "explanation": "Ambiguous numeric date format detected (e.g., DD/MM vs MM/DD or 2-digit year); human review required rather than guessing calendar order.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "cal-amb-02",
+    "split": "calibration",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Urban applicants are eligible except those paying income tax.",
+    "target_text": "நகர்ப்புற விண்ணப்பதாரர்கள் உதவித்தொகை பெற தகுதியுடையவர்கள்.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.847072
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "are eligible",
+        "target_value": "தகுதியுடையவர்",
+        "explanation": "Conditional exception, mixed polarity, or double-negative phrasing detected in an eligibility context; human review required.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-01",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Merit-cum-means fellows receive an annual contingency grant of Rs. 15,000.",
+    "target_text": "தகுதி மற்றும் வருமான அடிப்படையிலான உதவித்தொகை பெறுவோருக்கு ஆண்டு சில்லறை செலவுத் தொகை ரூ. 5,000 வழங்கப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.038462,
+      "char_3gram": 0.018293,
+      "param2_cosine": 0.730468
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "15000 INR",
+        "target_value": "5000 INR",
+        "explanation": "Comparable financial amount differs (15000 INR vs 5000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-02",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Research travel assistance is capped at ₹1,20,000 per academic year.",
+    "target_text": "ஆய்வுப் பயண உதவி ஒரு கல்வியாண்டிற்கு ரூ. 20,000 ஆக வரையறுக்கப்பட்டுள்ளது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.1,
+      "char_3gram": 0.047619,
+      "param2_cosine": 0.862217
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "120000 INR",
+        "target_value": "20000 INR",
+        "explanation": "Comparable financial amount differs (120000 INR vs 20000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-03",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "பிற்படுத்தப்பட்ட வகுப்பு விண்ணப்பதாரர்கள் ரூ. 400 பதிவு கட்டணம் செலுத்த வேண்டும்.",
+    "target_text": "OBC category applicants must pay a registration fee of Rs. 800.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.790834
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "400 INR",
+        "target_value": "800 INR",
+        "explanation": "Comparable financial amount differs (400 INR vs 800 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-04",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Small-scale weaver subsidy covers up to Rs. 2.5 lakh per loom.",
+    "target_text": "சிறு நெசவாளர் மானியம் ஒரு தறிக்கு ரூ. 1.5 லட்சம் வரை வழங்கப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.043478,
+      "char_3gram": 0.008696,
+      "param2_cosine": 0.896767
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "250000 INR",
+        "target_value": "150000 INR",
+        "explanation": "Comparable financial amount differs (250000 INR vs 150000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-05",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Dialysis reimbursement per session is INR 2,200.",
+    "target_text": "Dialysis reimbursement per session is INR 1,200.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.777778,
+      "char_3gram": 0.87234,
+      "param2_cosine": 0.934842
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "2200 INR",
+        "target_value": "1200 INR",
+        "explanation": "Comparable financial amount differs (2200 INR vs 1200 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-06",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "பேரிடர் நிவாரணத் தொகை பாதிக்கப்பட்ட வீட்டிற்கு 10,000 ரூபாய் ஆகும்.",
+    "target_text": "பேரிடர் நிவாரணத் தொகை பாதிக்கப்பட்ட வீட்டிற்கு 25,000 ரூபாய் ஆகும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.8,
+      "char_3gram": 0.880597,
+      "param2_cosine": 0.878495
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "10000 INR",
+        "target_value": "25000 INR",
+        "explanation": "Comparable financial amount differs (10000 INR vs 25000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-07",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Caution deposit payable at admission is Rs. 10,000.",
+    "target_text": "சேர்க்கையின்போது செலுத்த வேண்டிய பாதுகாப்பு வைப்புத்தொகை ரூ. 1,000 ஆகும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.058824,
+      "char_3gram": 0.018519,
+      "param2_cosine": 0.829916
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "10000 INR",
+        "target_value": "1000 INR",
+        "explanation": "Comparable financial amount differs (10000 INR vs 1000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-08",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "தீ பாதுகாப்பு சான்றிதழ் இல்லாத கட்டிடங்களுக்கு ரூ. 50,000 அபராதம் விதிக்கப்படும்.",
+    "target_text": "Buildings without a fire safety certificate face a penalty of Rs. 25,000.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.047619,
+      "char_3gram": 0.014286,
+      "param2_cosine": 0.906594
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "50000 INR",
+        "target_value": "25000 INR",
+        "explanation": "Comparable financial amount differs (50000 INR vs 25000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-09",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Laptop purchase reimbursement for engineering scholars is Rs. 35,000.",
+    "target_text": "பொறியியல் மாணவர்களுக்கான மடிக்கணினி உதவி ரூ. 25,000 வழங்கப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.058824,
+      "char_3gram": 0.024793,
+      "param2_cosine": 0.845419
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "35000 INR",
+        "target_value": "25000 INR",
+        "explanation": "Comparable financial amount differs (35000 INR vs 25000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-10",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "District infrastructure grant allocation stands at Rs. 2 crore.",
+    "target_text": "மாவட்ட உள்கட்டமைப்பு மானிய ஒதுக்கீடு ₹1.5 கோடி ஆகும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.800865
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "20000000 INR",
+        "target_value": "15000000 INR",
+        "explanation": "Comparable financial amount differs (20000000 INR vs 15000000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-11",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "மருத்துவப் பரிசோதனைக் கட்டணம் ரூ. ௧,௫௦௦ என நிர்ணயிக்கப்பட்டுள்ளது.",
+    "target_text": "The diagnostic screening fee is fixed at Rs. 500.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.838282
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "1500 INR",
+        "target_value": "500 INR",
+        "explanation": "Comparable financial amount differs (1500 INR vs 500 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-12",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Starting consolidated pay for junior fellows is 30,000 rupees per month.",
+    "target_text": "Starting consolidated pay for junior fellows is 22,000 rupees per month.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.846154,
+      "char_3gram": 0.888889,
+      "param2_cosine": 0.86555
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "30000 INR",
+        "target_value": "22000 INR",
+        "explanation": "Comparable financial amount differs (30000 INR vs 22000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-13",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "முதியோர் இல்லப் பராமரிப்பு நிதி ரூ. 75,000 வழங்கப்படும்.",
+    "target_text": "முதியோர் இல்லப் பராமரிப்பு நிதி ரூ. 45,000 வழங்கப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.777778,
+      "char_3gram": 0.888889,
+      "param2_cosine": 0.891428
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "75000 INR",
+        "target_value": "45000 INR",
+        "explanation": "Comparable financial amount differs (75000 INR vs 45000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-14",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Annual municipal water tariff is Rs. 1,800 per residential connection.",
+    "target_text": "வீட்டுக் குடிநீர் இணைப்பிற்கான வருடாந்திர கட்டணம் ஆயிரத்து இருநூறு ரூபாய் ஆகும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.863765
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "1800 INR",
+        "target_value": null,
+        "explanation": "Only one side specifies an explicit currency amount; review manually to confirm whether an amount was omitted or phrased non-numerically.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amt-15",
+    "split": "held_out",
+    "category": "amount",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "The 1952 public library endowment was established with Rs. 4,00,000.",
+    "target_text": "1952 பொது நூலக அறக்கட்டளை ரூ. 40,000 நிதியுடன் தொடங்கப்பட்டது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "AMOUNT_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.105263,
+      "char_3gram": 0.0625,
+      "param2_cosine": 0.953075
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "AMOUNT_MISMATCH",
+        "severity": "high",
+        "source_value": "400000 INR",
+        "target_value": "40000 INR",
+        "explanation": "Comparable financial amount differs (400000 INR vs 40000 INR); verify the original documents.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-01",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Renewal forms must be uploaded on or before February 28, 2027.",
+    "target_text": "புதுப்பித்தல் படிவங்களை பிப்ரவரி 18, 2027 அல்லது அதற்கு முன் பதிவேற்ற வேண்டும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.05,
+      "char_3gram": 0.031746,
+      "param2_cosine": 0.893739
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-02-28",
+        "target_value": "2027-02-18",
+        "explanation": "Comparable date differs (2027-02-28 vs 2027-02-18); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-02",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "பொறியியல் சேர்க்கை இறுதித் தேதி செப்டம்பர் 5, 2027 ஆகும்.",
+    "target_text": "The final date for engineering admission is September 15, 2027.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.058824,
+      "char_3gram": 0.037383,
+      "param2_cosine": 0.857726
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-09-05",
+        "target_value": "2027-09-15",
+        "explanation": "Comparable date differs (2027-09-05 vs 2027-09-15); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-03",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Age eligibility is calculated as of July 1, 2027.",
+    "target_text": "Age eligibility is calculated as of January 1, 2027.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.8,
+      "char_3gram": 0.788462,
+      "param2_cosine": 0.974386
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-07-01",
+        "target_value": "2027-01-01",
+        "explanation": "Comparable date differs (2027-07-01 vs 2027-01-01); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-04",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "ரேஷன் அட்டை திருத்த முகாம் மார்ச் 12 அன்று நடைபெறும்.",
+    "target_text": "ரேஷன் அட்டை திருத்த முகாம் மார்ச் 22 அன்று நடைபெறும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.777778,
+      "char_3gram": 0.886792,
+      "param2_cosine": 0.957147
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "March 12",
+        "target_value": "March 22",
+        "explanation": "Comparable date differs (March 12 vs March 22); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-05",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Blood donation drive begins on April 7, 2027.",
+    "target_text": "ரத்ததான முகாம் ஏப்ரல் 17, 2027 அன்று தொடங்குகிறது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.071429,
+      "char_3gram": 0.04878,
+      "param2_cosine": 0.805079
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-04-07",
+        "target_value": "2027-04-17",
+        "explanation": "Comparable date differs (2027-04-07 vs 2027-04-17); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-06",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Reservoir shutter maintenance is scheduled for 2027-06-10.",
+    "target_text": "நீர்த்தேக்க மதகு பராமரிப்பு ஜூன் 25, 2027 அன்று நடைபெறும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0625,
+      "char_3gram": 0.038095,
+      "param2_cosine": 0.800778
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-06-10",
+        "target_value": "2027-06-25",
+        "explanation": "Comparable date differs (2027-06-10 vs 2027-06-25); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-07",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "விண்ணப்பத் திருத்தச் சாளரம் நவம்பர் 10, 2027 அன்று மூடப்படும்.",
+    "target_text": "The application correction window closes on November 2, 2027.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0625,
+      "char_3gram": 0.028037,
+      "param2_cosine": 0.887562
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-11-10",
+        "target_value": "2027-11-02",
+        "explanation": "Comparable date differs (2027-11-10 vs 2027-11-02); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-08",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Skill test results will be announced on 28 December 2027.",
+    "target_text": "திறன் தேர்வு முடிவுகள் டிசம்பர் 18, 2027 அன்று வெளியிடப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.058824,
+      "char_3gram": 0.028037,
+      "param2_cosine": 0.891406
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-12-28",
+        "target_value": "2027-12-18",
+        "explanation": "Comparable date differs (2027-12-28 vs 2027-12-18); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-09",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Hostel allotment commences on August 1, 2027.",
+    "target_text": "Hostel allotment commences on August 11, 2027.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.75,
+      "char_3gram": 0.928571,
+      "param2_cosine": 0.978758
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": false,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-08-01",
+        "target_value": "2027-08-11",
+        "explanation": "Comparable date differs (2027-08-01 vs 2027-08-11); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-10",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "பயிர் காப்பீட்டு பிரீமியம் செலுத்த கடைசி நாள் 2027-07-31 ஆகும்.",
+    "target_text": "பயிர் காப்பீட்டு பிரீமியம் செலுத்த கடைசி நாள் ஜூலை 15, 2027 ஆகும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.666667,
+      "char_3gram": 0.742857,
+      "param2_cosine": 0.939809
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-07-31",
+        "target_value": "2027-07-15",
+        "explanation": "Comparable date differs (2027-07-31 vs 2027-07-15); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-11",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "The observatory was inaugurated on January 26, 1962.",
+    "target_text": "இந்த வானிலை ஆய்வுக்கூடம் ஜனவரி 26, 1964 அன்று திறக்கப்பட்டது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.066667,
+      "char_3gram": 0.05102,
+      "param2_cosine": 0.792417
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "1962-01-26",
+        "target_value": "1964-01-26",
+        "explanation": "Comparable date differs (1962-01-26 vs 1964-01-26); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-12",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Annual science exhibition runs from May 3, 2027.",
+    "target_text": "வருடாந்திர அறிவியல் கண்காட்சி மே 13, 2027 முதல் நடைபெறும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.066667,
+      "char_3gram": 0.043011,
+      "param2_cosine": 0.923923
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "2027-05-03",
+        "target_value": "2027-05-13",
+        "explanation": "Comparable date differs (2027-05-03 vs 2027-05-13); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-13",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Polio immunization booth operates on 14.02.2027.",
+    "target_text": "போலியோ சொட்டு மருந்து முகாம் 21.02.2027 அன்று செயல்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.133333,
+      "char_3gram": 0.065934,
+      "param2_cosine": 0.864304
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-dt-14",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Applications close at the end of November 2027.",
+    "target_text": "விண்ணப்பங்கள் நவம்பர் 15, 2027 அன்று முடிவடைகின்றன.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.076923,
+      "char_3gram": 0.034483,
+      "param2_cosine": 0.900142
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "November 2027",
+        "target_value": "2027-11-15",
+        "explanation": "Date granularities differ (November 2027 vs 2027-11-15); review manually.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-dt-15",
+    "split": "held_out",
+    "category": "date",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "பள்ளிப் பேருந்து பாதுகாப்பு ஆய்வு அக்டோபர் 30 அன்று நிறைவடையும்.",
+    "target_text": "School bus safety inspection concludes on October 20.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "DATE_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.863721
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "DATE_MISMATCH",
+        "severity": "high",
+        "source_value": "October 30",
+        "target_value": "October 20",
+        "explanation": "Comparable date differs (October 30 vs October 20); confirm the authoritative deadline or date.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-01",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Candidates must score at least 65% in Physics and Mathematics.",
+    "target_text": "மாணவர்கள் இயற்பியல் மற்றும் கணிதத்தில் குறைந்தபட்சம் 55% மதிப்பெண் பெற்றிருக்க வேண்டும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.889191
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "65%",
+        "target_value": "55%",
+        "explanation": "Comparable numerical value differs (65% vs 55%); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-02",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "விண்ணப்பதாரர்களின் அதிகபட்ச வயது வரம்பு 32 வயது ஆகும்.",
+    "target_text": "The upper age limit for applicants is 28 years.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.879705
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "32 years (age)",
+        "target_value": "28 years",
+        "explanation": "Incompatible numerical units or contexts (age vs duration_y); manual review required rather than comparing across units.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-03",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Fellowship tenure is limited to 36 months.",
+    "target_text": "உதவித்தொகை காலம் 24 மாதங்கள் மட்டுமே.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.725241
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "36 months",
+        "target_value": "24 months",
+        "explanation": "Comparable numerical value differs (36 months vs 24 months); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-04",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Quarantine observation period is 14 days.",
+    "target_text": "Quarantine observation period is 1 week.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.5,
+      "char_3gram": 0.744186,
+      "param2_cosine": 0.912387
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "14 days",
+        "target_value": "7 days",
+        "explanation": "Comparable numerical value differs (14 days vs 7 days); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-05",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "குடிநீர் குழாய் அமைக்கும் பணி 12 கிலோமீட்டர் தூரத்திற்கு நடைபெறும்.",
+    "target_text": "குடிநீர் குழாய் அமைக்கும் பணி 8 கிலோமீட்டர் தூரத்திற்கு நடைபெறும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.777778,
+      "char_3gram": 0.890625,
+      "param2_cosine": 0.891392
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "12000 m",
+        "target_value": "8000 m",
+        "explanation": "Comparable numerical value differs (12000 m vs 8000 m); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-06",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "School zone speed limit is capped at 30 km.",
+    "target_text": "பள்ளி மண்டலத்தில் வேக வரம்பு 40 கி.மீ ஆக நிர்ணயிக்கப்பட்டுள்ளது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.840325
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "30000 m",
+        "target_value": "40000 m",
+        "explanation": "Comparable numerical value differs (30000 m vs 40000 m); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-07",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Candidates may submit at most 3 college preferences.",
+    "target_text": "மாணவர்கள் அதிகபட்சம் 5 கல்லூரி விருப்பங்களைத் தேர்ந்தெடுக்கலாம்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.814365
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "3",
+        "target_value": "5",
+        "explanation": "Comparable numerical value differs (3 vs 5); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-08",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "குழந்தைகளுக்கான மருந்து அளவு 250 மில்லி ஆகும்.",
+    "target_text": "Paediatric liquid dosage is 500 ml.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.83508
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "250 ml",
+        "target_value": "500 years (age)",
+        "explanation": "Incompatible numerical units or contexts (volume vs age); manual review required rather than comparing across units.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-09",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Minimum required typing speed is 40 words per minute.",
+    "target_text": "Minimum required typing speed is 30 words per minute.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.8,
+      "char_3gram": 0.882353,
+      "param2_cosine": 0.914086
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "40",
+        "target_value": "30",
+        "explanation": "Comparable numerical value differs (40 vs 30); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-10",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "முதலமைச்சர் பயிற்சித் திட்டத்தில் 2,000 இளைஞர்கள் சேர்க்கப்படுவர்.",
+    "target_text": "முதலமைச்சர் பயிற்சித் திட்டத்தில் 1,500 இளைஞர்கள் சேர்க்கப்படுவர்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.555556,
+      "char_3gram": 0.850746,
+      "param2_cosine": 0.904141
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "2000",
+        "target_value": "1500",
+        "explanation": "Comparable numerical value differs (2000 vs 1500); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-11",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "The botanical garden spans 52 hectares.",
+    "target_text": "இந்தத் தாவரவியல் பூங்கா 40 ஹெக்டேர் பரப்பளவு கொண்டது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.790394
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "52",
+        "target_value": "40",
+        "explanation": "Comparable numerical value differs (52 vs 40); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-12",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Night express departs with 18 coaches.",
+    "target_text": "இரவு விரைவு ரயில் 22 பெட்டிகளுடன் புறப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.790026
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "18",
+        "target_value": "22",
+        "explanation": "Comparable numerical value differs (18 vs 22); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-13",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Students scoring ninety percent receive full hostel waiver.",
+    "target_text": "85 சதவீதம் மதிப்பெண் பெறும் மாணவர்களுக்கு முழு விடுதிக் கட்டண விலக்கு கிடைக்கும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.867936
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": null,
+        "target_value": "85%",
+        "explanation": "Multiple numerical values or single-sided figures detected; manual review required to confirm alignment context.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-14",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Grievance redressal must finish within 48 hours.",
+    "target_text": "குறை தீர்க்கும் நடவடிக்கை 72 மணிநேரத்திற்குள் முடிக்கப்பட வேண்டும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.826163
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "48 hours",
+        "target_value": "72 hours",
+        "explanation": "Comparable numerical value differs (48 hours vs 72 hours); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-num-15",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "இட ஒதுக்கீட்டின் கீழ் 120 மருத்துவ இடங்கள் உள்ளன.",
+    "target_text": "There are 150 medical seats under the state quota.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.798987
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "120",
+        "target_value": "150",
+        "explanation": "Comparable numerical value differs (120 vs 150); confirm the original figures.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-01",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "First-generation graduates are eligible for the tuition exemption.",
+    "target_text": "முதல் தலைமுறை பட்டதாரிகள் கல்விக் கட்டண விலக்கு பெற தகுதியற்றவர்கள்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.899629
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "are eligible",
+        "target_value": "தகுதியற்றவர்",
+        "explanation": "Comparable eligibility polarity conflicts (are eligible vs தகுதியற்றவர்); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-02",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "வறுமைக் கோட்டிற்குக் கீழ் உள்ள குடும்பங்கள் இலவச எரிவாயு இணைப்பு பெற தகுதியுடையவர்கள்.",
+    "target_text": "Below-poverty-line households are not eligible for the free gas connection.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.864564
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "தகுதியுடையவர்",
+        "target_value": "are not eligible",
+        "explanation": "Comparable eligibility polarity conflicts (தகுதியுடையவர் vs are not eligible); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-03",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Final-year undergraduates are eligible to sit for the screening exam.",
+    "target_text": "Final-year undergraduates are disqualified from sitting for the screening exam.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.571429,
+      "char_3gram": 0.573034,
+      "param2_cosine": 0.920791
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "are eligible",
+        "target_value": "disqualified from",
+        "explanation": "Comparable eligibility polarity conflicts (are eligible vs disqualified from); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-04",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "விளையாட்டு வீரர்கள் சிறப்பு இட ஒதுக்கீட்டிற்கு விண்ணப்பிக்கலாம்.",
+    "target_text": "விளையாட்டு வீரர்கள் சிறப்பு இட ஒதுக்கீட்டிற்கு விண்ணப்பிக்க முடியாது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.625,
+      "char_3gram": 0.80303,
+      "param2_cosine": 0.899544
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "விண்ணப்பிக்கலாம்",
+        "target_value": "விண்ணப்பிக்க முடியாது",
+        "explanation": "Comparable eligibility polarity conflicts (விண்ணப்பிக்கலாம் vs விண்ணப்பிக்க முடியாது); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-05",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Patients earning below Rs. 1,50,000 annually qualify for free cardiac care.",
+    "target_text": "ஆண்டு வருமானம் ரூ. 1,50,000-க்கு மேல் உள்ள நோயாளிகள் இலவச இதய சிகிச்சைக்கு தகுதியுடையவர்கள்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.125,
+      "char_3gram": 0.055556,
+      "param2_cosine": 0.963591
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "below",
+        "target_value": "மேல்",
+        "explanation": "Eligibility threshold direction is inverted (below vs மேல்); verify qualifying criteria in both texts.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-06",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Migrant workers are entitled to temporary shelter relief.",
+    "target_text": "புலம்பெயர்ந்த தொழிலாளர்கள் தற்காலிக முகாம் நிவாரணம் பெற தகுதி இல்லை.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.876023
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "entitled to",
+        "target_value": "தகுதி இல்லை",
+        "explanation": "Comparable eligibility polarity conflicts (entitled to vs தகுதி இல்லை); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-07",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "அரசு ஊழியர்களின் குடும்பத்தினர் இந்த மானியத் திட்டத்திலிருந்து விலக்கப்படுகிறார்கள்.",
+    "target_text": "Families of government employees are eligible for this subsidy scheme.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.876584
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "விலக்கப்படுகிறார்",
+        "target_value": "are eligible",
+        "explanation": "Comparable eligibility polarity conflicts (விலக்கப்படுகிறார் vs are eligible); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-08",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Distance-learning students are excluded from the research fellowship.",
+    "target_text": "தொலைதூரக் கல்வி மாணவர்கள் ஆராய்ச்சி உதவித்தொகை பெற தகுதி பெறுவார்கள்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.831129
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-elig-09",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Candidates without prior experience cannot apply for the senior analyst post.",
+    "target_text": "Candidates without prior experience are permitted to apply for the senior analyst post.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.714286,
+      "char_3gram": 0.72093,
+      "param2_cosine": 0.935805
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "cannot apply",
+        "target_value": "permitted to apply",
+        "explanation": "Comparable eligibility polarity conflicts (cannot apply vs permitted to apply); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-10",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "தமிழ் வழியில் படித்தவர்கள் முன்னுரிமை ஒதுக்கீட்டிற்கு தகுதியுடையவர்கள்.",
+    "target_text": "தமிழ் வழியில் படித்தவர்கள் முன்னுரிமை ஒதுக்கீட்டிற்கு தகுதியுடையவரல்ல.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.714286,
+      "char_3gram": 0.955224,
+      "param2_cosine": 0.927879
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": false,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "தகுதியுடையவர்",
+        "target_value": "தகுதியுடையவரல்ல",
+        "explanation": "Comparable eligibility polarity conflicts (தகுதியுடையவர் vs தகுதியுடையவரல்ல); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-11",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Tenants without a registered lease are ineligible for crop compensation.",
+    "target_text": "பதிவு செய்யப்பட்ட குத்தகை ஒப்பந்தம் இல்லாத விவசாயிகளும் பயிர் இழப்பீடு பெறத் தகுதியானவர்கள்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.877665
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "ineligible",
+        "target_value": "தகுதியானவர்",
+        "explanation": "Comparable eligibility polarity conflicts (ineligible vs தகுதியானவர்); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-12",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Private clinic doctors are not qualified for the rural service bonus.",
+    "target_text": "தனியார் மருத்துவமனை மருத்துவர்கள் கிராமப்புற சேவை ஊக்கத்தொகை பெற தகுதியுடையவர்கள்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.890511
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": true,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": [
+      {
+        "type": "ELIGIBILITY_MISMATCH",
+        "severity": "high",
+        "source_value": "not qualified",
+        "target_value": "தகுதியுடையவர்",
+        "explanation": "Comparable eligibility polarity conflicts (not qualified vs தகுதியுடையவர்); verify the authoritative criteria.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-elig-13",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Recipients must not hold any other central government fellowship simultaneously.",
+    "target_text": "மாணவர்கள் பிற மத்திய அரசு உதவித்தொகையுடன் இதையும் சேர்த்துப் பெறலாம்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.713403
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-elig-14",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Only permanent residents of the district may apply for the village assistant post.",
+    "target_text": "பிற மாவட்டங்களில் வசிப்பவர்களும் கிராம உதவியாளர் பணிக்கு விண்ணப்பிக்கலாம்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.848015
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-elig-15",
+    "split": "held_out",
+    "category": "eligibility",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "அவசர ஊர்தி நுழைவுக்கு எந்தக் கட்டணமும் கிடையாது.",
+    "target_text": "Emergency ambulances are barred from entering without a toll pass.",
+    "is_ambiguous": false,
+    "expected_discrepancy": true,
+    "expected_finding_types": [
+      "ELIGIBILITY_MISMATCH"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.742938
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-01",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "The annual hostel maintenance grant is Rs. 18,000.",
+    "target_text": "வருடாந்திர விடுதிப் பராமரிப்பு மானியம் ரூ. 18,000 ஆகும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.133333,
+      "char_3gram": 0.054348,
+      "param2_cosine": 0.943429
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-02",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "விவசாய இயந்திர மானியம் ₹1,00,000 வரை வழங்கப்படும்.",
+    "target_text": "Agricultural machinery subsidy up to Rs. 1 lakh is provided.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.058824,
+      "char_3gram": 0.010101,
+      "param2_cosine": 0.951084
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-03",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Counselling starts on 15th August, 2027.",
+    "target_text": "கலந்தாய்வு 2027 ஆகஸ்ட் 15 அன்று தொடங்கும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.090909,
+      "char_3gram": 0.056338,
+      "param2_cosine": 0.843189
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-04",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Physical endurance test covers 1.5 km.",
+    "target_text": "உடற்தகுதித் தேர்வில் 1500 மீட்டர் ஓட்டம் உள்ளது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.878584
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-05",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Immunization records must be retained for 2 weeks after discharge.",
+    "target_text": "மருத்துவமனையிலிருந்து வீடு திரும்பிய பின் 14 நாட்கள் தடுப்பூசி பதிவை வைத்திருக்க வேண்டும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.850488
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-06",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Form 16 must be signed by the ward officer.",
+    "target_text": "படிவம் 16 வார்டு அலுவலரால் கையொப்பமிடப்பட வேண்டும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.071429,
+      "char_3gram": 0.02381,
+      "param2_cosine": 0.927983
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-07",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Students with annual family income below Rs. 2,00,000 are eligible.",
+    "target_text": "குடும்ப ஆண்டு வருமானம் ரூ. 2,00,000-க்கு குறைவாக உள்ள மாணவர்கள் தகுதியுடையவர்கள்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.142857,
+      "char_3gram": 0.047619,
+      "param2_cosine": 0.973008
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-08",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "ta",
+    "target_language": "en",
+    "source_text": "நலவாரிய உறுப்பினர்களுக்கு விண்ணப்பக் கட்டணம் இல்லை.",
+    "target_text": "No application fee is required for welfare board members.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.883711
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-09",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Age limit for general candidates is between 18 and 30 years.",
+    "target_text": "பொதுப் பிரிவு விண்ணப்பதாரர்களுக்கான வயது வரம்பு 18 முதல் 30 வயது வரை.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.111111,
+      "char_3gram": 0.036036,
+      "param2_cosine": 0.905551
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "18; 30 years",
+        "target_value": "18 years (age); 30 years (age)",
+        "explanation": "Multiple numerical values or single-sided figures detected; manual review required to confirm alignment context.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-eq-10",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "33% seats are earmarked for women candidates.",
+    "target_text": "33 சதவீதம் இடங்கள் பெண் விண்ணப்பதாரர்களுக்கு ஒதுக்கப்பட்டுள்ளன.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.083333,
+      "char_3gram": 0.010417,
+      "param2_cosine": 0.921461
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-11",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Emergency helpline 108 operates around the clock.",
+    "target_text": "அவசர உதவி எண் 108 இருபத்து நான்கு மணி நேரமும் செயல்படுகிறது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.066667,
+      "char_3gram": 0.03,
+      "param2_cosine": 0.934357
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-12",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Do not park vehicles in front of hospital emergency gates.",
+    "target_text": "மருத்துவமனை அவசர வாயிலின் முன் வாகனங்களை நிறுத்த வேண்டாம்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.937713
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-13",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Aadhaar authentication is optional when alternate identity proof is submitted.",
+    "target_text": "Alternate identity proof may be submitted instead of Aadhaar authentication.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.461538,
+      "char_3gram": 0.550562,
+      "param2_cosine": 0.917008
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-14",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "1. Original transfer certificate must be produced during verification.",
+    "target_text": "சரிபார்ப்பின்போது அசல் மாற்றுச் சான்றிதழ் சமர்ப்பிக்கப்பட வேண்டும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.873633
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-15",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "விண்ணப்பதாரர்கள் சமீபத்திய புகைப்படத்தை இணைக்க வேண்டும்.",
+    "target_text": "சமீபத்திய புகைப்படம் விண்ணப்பதாரர்களால் இணைக்கப்பட வேண்டும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.25,
+      "char_3gram": 0.615385,
+      "param2_cosine": 0.968614
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-16",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "The railway bridge opened in 1914 and spans 2.06 km.",
+    "target_text": "இந்த ரயில் பாலம் 1914 ஆம் ஆண்டில் திறக்கப்பட்டது மற்றும் 2.06 கிலோமீட்டர் நீளம் கொண்டது.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.142857,
+      "char_3gram": 0.068376,
+      "param2_cosine": 0.947207
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-17",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "The annual monsoon brings roughly 950 mm of rainfall.",
+    "target_text": "The annual monsoon brings approximately 950 mm of rainfall.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.8,
+      "char_3gram": 0.68254,
+      "param2_cosine": 0.999008
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-18",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "ta",
+    "target_language": "ta",
+    "source_text": "நுகர்வோர் குறைதீர் கூட்டம் ஒவ்வொரு மாதமும் 10-ஆம் தேதி நடைபெறும்.",
+    "target_text": "நுகர்வோர் குறைதீர் கூட்டம் மாதந்தோறும் 10 ஆம் தேதி நடத்தப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.545455,
+      "char_3gram": 0.547945,
+      "param2_cosine": 0.992163
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-19",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Tuition fee reimbursement of ₹22,500 is transferred directly via DBT.",
+    "target_text": "கல்விக் கட்டணத் தொகை 22,500 ரூபாய் நேரடி வங்கிப் பரிமாற்றம் மூலம் வழங்கப்படும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.1,
+      "char_3gram": 0.045113,
+      "param2_cosine": 0.904131
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-20",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Beneficiaries must submit life certificates before 2027-11-30.",
+    "target_text": "பயனாளிகள் நவம்பர் 30, 2027-க்குள் உயிர்வாழ் சான்றிதழ் சமர்ப்பிக்க வேண்டும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.125,
+      "char_3gram": 0.042017,
+      "param2_cosine": 0.885911
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-21",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "en",
+    "source_text": "Mobile fever clinic distributes 500 g ORS packets per family.",
+    "target_text": "Mobile fever clinic distributes 0.5 kg ORS packets per family.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.615385,
+      "char_3gram": 0.793651,
+      "param2_cosine": 0.975996
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-eq-22",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Public parks remain closed during severe thunderstorm alerts.",
+    "target_text": "கடுமையான இடி மழை எச்சரிக்கையின்போது பொதுப் பூங்காக்கள் மூடப்பட்டிருக்கும்.",
+    "is_ambiguous": false,
+    "expected_discrepancy": false,
+    "expected_finding_types": [],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.928813
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": false
+    },
+    "deterministic_findings": []
+  },
+  {
+    "case_id": "hold-amb-01",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Document verification will be held on 04/05/2027.",
+    "target_text": "சான்றிதழ் சரிபார்ப்பு மே 4, 2027 அன்று நடைபெறும்.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.066667,
+      "char_3gram": 0.034884,
+      "param2_cosine": 0.934288
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": false,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "ambiguous:04/05/2027",
+        "target_value": "2027-05-04",
+        "explanation": "Ambiguous numeric date format detected (e.g., DD/MM vs MM/DD or 2-digit year); human review required rather than guessing calendar order.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amb-02",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Total assistance includes Rs. 12,000 for tuition and Rs. 6,000 for books.",
+    "target_text": "மொத்த உதவித்தொகை ரூ. 18,000 வழங்கப்படும்.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.0625,
+      "char_3gram": 0.032609,
+      "param2_cosine": 0.774
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "12000 INR; 6000 INR",
+        "target_value": "18000 INR",
+        "explanation": "Multiple or non-aligned financial amounts detected across clauses; manual review required rather than guessing pairwise correspondence.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amb-03",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Candidates are not disqualified solely due to a gap year.",
+    "target_text": "படிப்பில் இடைவெளி உள்ள விண்ணப்பதாரர்கள் தேர்வுக்கு தகுதியுடையவர்கள்.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.80773
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "double-negative phrasing",
+        "target_value": "தகுதியுடையவர்",
+        "explanation": "Conditional exception, mixed polarity, or double-negative phrasing detected in an eligibility context; human review required.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amb-04",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Training duration is 1 month.",
+    "target_text": "பயிற்சி காலம் 30 நாட்கள் ஆகும்.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.827011
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "1 months",
+        "target_value": "30 days",
+        "explanation": "Incompatible numerical units or contexts (duration_m vs duration_dw); manual review required rather than comparing across units.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amb-05",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Special camp ends on March 15.",
+    "target_text": "சிறப்பு முகாம் மார்ச் 15, 2027 அன்று முடிவடைகிறது.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.083333,
+      "char_3gram": 0.014286,
+      "param2_cosine": 0.825968
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "March 15",
+        "target_value": "2027-03-15",
+        "explanation": "Month and day match (March 15 vs 2027-03-15), but one document omits the year; do not infer missing years automatically.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amb-06",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Grant support is USD 1,000 for overseas workshop delegates.",
+    "target_text": "வெளிநாட்டுப் பயிலரங்கிற்கு ரூ. 1,000 உதவி வழங்கப்படும்.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.133333,
+      "char_3gram": 0.049505,
+      "param2_cosine": 0.846341
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "1000 USD",
+        "target_value": "1000 INR",
+        "explanation": "Different currency units detected (USD vs INR); cannot convert deterministically without verified exchange terms.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amb-07",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "The river basin covers 14,500 square kilometers across two states.",
+    "target_text": "ஆற்றுப் படுகை இரு மாநிலங்களில் பரவியுள்ளது.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.725514
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "14500",
+        "target_value": null,
+        "explanation": "Multiple numerical values or single-sided figures detected; manual review required to confirm alignment context.",
+        "rights_impact": null
+      }
+    ]
+  },
+  {
+    "case_id": "hold-amb-08",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "source_text": "Applicants are eligible unless suspended for disciplinary misconduct.",
+    "target_text": "தகுதியுள்ள விண்ணப்பதாரர்கள் விண்ணப்பிக்கலாம்.",
+    "is_ambiguous": true,
+    "expected_discrepancy": false,
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "scores": {
+      "token_jaccard": 0.0,
+      "char_3gram": 0.0,
+      "param2_cosine": 0.805141
+    },
+    "predictions": {
+      "always_predict_discrepancy": true,
+      "lexical_token_jaccard": true,
+      "lexical_char_3gram": true,
+      "param2_embedding_only": true,
+      "deterministic_verifier_discrepancy": false,
+      "deterministic_verifier_review_required": true
+    },
+    "deterministic_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "are eligible",
+        "target_value": "விண்ணப்பிக்கலாம்",
+        "explanation": "Conditional exception, mixed polarity, or double-negative phrasing detected in an eligibility context; human review required.",
+        "rights_impact": null
+      }
+    ]
+  }
+]

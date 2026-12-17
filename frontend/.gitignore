@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+coverage/
+*.tsbuildinfo
+
+# The repository's Python lib/ rule also matches frontend source.
+!/src/lib/

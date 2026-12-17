@@ -1,0 +1,282 @@
+{
+  "evaluation_scope": "standalone_deterministic_verifier",
+  "note": "Standalone deterministic verification metrics only (verify_pair + classify_rights). Must NOT be presented as end-to-end Param 2 hybrid alignment performance.",
+  "dataset_id": "arthguard-v2-verification-synthetic-120",
+  "dataset_validation": {
+    "total_cases": 120,
+    "duplicate_case_ids": [],
+    "duplicate_pairs": [],
+    "calibration_document_count": 30,
+    "held_out_document_count": 90,
+    "split_document_overlap": [],
+    "is_clean": true
+  },
+  "splits": {
+    "calibration": {
+      "sample_counts": {
+        "total_cases": 30,
+        "non_ambiguous_cases": 28,
+        "equivalent_cases": 8,
+        "ambiguous_cases": 2
+      },
+      "binary_discrepancy_metrics": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571
+      },
+      "exact_finding_set_accuracy_non_ambiguous": 0.7857,
+      "exact_finding_set_accuracy_all": 0.8,
+      "equivalent_pair_confirmed_fp_rate": 0.0,
+      "equivalent_pair_review_overflag_rate": 0.125,
+      "ambiguous_case_review_detection_rate": 1.0,
+      "ambiguous_case_confirmed_fp_count": 0,
+      "per_finding_type_metrics": {
+        "AMOUNT_MISMATCH": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "DATE_MISMATCH": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "ELIGIBILITY_MISMATCH": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "NUMBER_MISMATCH": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75
+        }
+      },
+      "category_metrics": {
+        "ambiguous": {
+          "total": 2,
+          "exact_matches": 2,
+          "exact_finding_set_accuracy": 1.0,
+          "review_required_count": 2,
+          "review_detection_rate": 1.0,
+          "confirmed_discrepancy_fp_count": 0
+        },
+        "amount": {
+          "total": 5,
+          "exact_matches": 4,
+          "exact_finding_set_accuracy": 0.8,
+          "review_required_count": 0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "date": {
+          "total": 5,
+          "exact_matches": 4,
+          "exact_finding_set_accuracy": 0.8,
+          "review_required_count": 1,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "eligibility": {
+          "total": 5,
+          "exact_matches": 4,
+          "exact_finding_set_accuracy": 0.8,
+          "review_required_count": 0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "equivalent": {
+          "total": 8,
+          "exact_matches": 7,
+          "exact_finding_set_accuracy": 0.875,
+          "review_required_count": 1,
+          "confirmed_discrepancy_fp_rate": 0.0,
+          "review_overflag_rate": 0.125
+        },
+        "number": {
+          "total": 5,
+          "exact_matches": 3,
+          "exact_finding_set_accuracy": 0.6,
+          "review_required_count": 2,
+          "tp": 3,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75
+        }
+      },
+      "latency_ms": 13.88
+    },
+    "held_out": {
+      "sample_counts": {
+        "total_cases": 90,
+        "non_ambiguous_cases": 82,
+        "equivalent_cases": 22,
+        "ambiguous_cases": 8
+      },
+      "binary_discrepancy_metrics": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 10,
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091
+      },
+      "exact_finding_set_accuracy_non_ambiguous": 0.8659,
+      "exact_finding_set_accuracy_all": 0.8778,
+      "equivalent_pair_confirmed_fp_rate": 0.0,
+      "equivalent_pair_review_overflag_rate": 0.0455,
+      "ambiguous_case_review_detection_rate": 1.0,
+      "ambiguous_case_confirmed_fp_count": 0,
+      "per_finding_type_metrics": {
+        "AMOUNT_MISMATCH": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655
+        },
+        "DATE_MISMATCH": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.8667,
+          "f1": 0.9286
+        },
+        "ELIGIBILITY_MISMATCH": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.7333,
+          "f1": 0.8461
+        },
+        "NUMBER_MISMATCH": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        }
+      },
+      "category_metrics": {
+        "ambiguous": {
+          "total": 8,
+          "exact_matches": 8,
+          "exact_finding_set_accuracy": 1.0,
+          "review_required_count": 8,
+          "review_detection_rate": 1.0,
+          "confirmed_discrepancy_fp_count": 0
+        },
+        "amount": {
+          "total": 15,
+          "exact_matches": 14,
+          "exact_finding_set_accuracy": 0.9333,
+          "review_required_count": 1,
+          "tp": 14,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655
+        },
+        "date": {
+          "total": 15,
+          "exact_matches": 13,
+          "exact_finding_set_accuracy": 0.8667,
+          "review_required_count": 1,
+          "tp": 13,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.8667,
+          "f1": 0.9286
+        },
+        "eligibility": {
+          "total": 15,
+          "exact_matches": 11,
+          "exact_finding_set_accuracy": 0.7333,
+          "review_required_count": 0,
+          "tp": 11,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.7333,
+          "f1": 0.8461
+        },
+        "equivalent": {
+          "total": 22,
+          "exact_matches": 21,
+          "exact_finding_set_accuracy": 0.9545,
+          "review_required_count": 1,
+          "confirmed_discrepancy_fp_rate": 0.0,
+          "review_overflag_rate": 0.0455
+        },
+        "number": {
+          "total": 15,
+          "exact_matches": 12,
+          "exact_finding_set_accuracy": 0.8,
+          "review_required_count": 3,
+          "tp": 12,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        }
+      },
+      "latency_ms": 36.66
+    }
+  },
+  "comparison_baselines": {
+    "lexical_baseline": {
+      "status": "pending",
+      "reason": "Awaiting lexical token-overlap baseline scores."
+    },
+    "param2_embedding_only": {
+      "status": "pending",
+      "reason": "Awaiting measured BharatGen Param 2 cosine similarity scores."
+    },
+    "arthguard_hybrid_end_to_end": {
+      "status": "pending",
+      "reason": "Pending integration with Hariprasad's Param 2 semantic alignment outputs."
+    }
+  },
+  "limitations": [
+    "All 120 cases are synthetic examples authored for evaluation; none represent official government notices.",
+    "Tamil examples carry bilingual_review_status='pending_manual_tamil_review' until independent human validation.",
+    "Standalone evaluation assumes matched clause pairs and does not measure upstream Param 2 alignment errors."
+  ],
+  "measured_at": "2026-12-17T05:47:07.071329+00:00"
+}

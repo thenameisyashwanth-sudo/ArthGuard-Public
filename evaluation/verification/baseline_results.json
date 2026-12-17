@@ -1,0 +1,1388 @@
+{
+  "experiment_scope": "y2_2_paired_clause_discrepancy_baselines",
+  "note": "Paired-clause discrepancy comparison on frozen 120-case synthetic dataset. Not a full-document alignment or end-to-end hybrid evaluation.",
+  "dataset_sha256": "8abc0061d5fca9107ce910e996b8ce124ada3e8f9d37b67e2d0691fdeb360da5",
+  "sample_counts": {
+    "total_cases": 120,
+    "calibration_total": 30,
+    "calibration_non_ambiguous": 28,
+    "calibration_ambiguous": 2,
+    "held_out_total": 90,
+    "held_out_non_ambiguous": 82,
+    "held_out_ambiguous": 8
+  },
+  "param2_execution": {
+    "status": "completed",
+    "unique_texts_total": 240,
+    "vectors_resolved": 240,
+    "cache_hits": 0,
+    "requests_attempted": 15,
+    "requests_succeeded": 15,
+    "total_tokens_used": 4966,
+    "embedding_dimension": 2048,
+    "failures": []
+  },
+  "baselines": {
+    "always_predict_discrepancy": {
+      "status": "completed",
+      "selected_threshold": null,
+      "note": "Trivial majority-class baseline predicting discrepancy (True) on every pair.",
+      "calibration": {
+        "overall": {
+          "sample_count": 28,
+          "positive_count": 20,
+          "negative_count": 8,
+          "tp": 20,
+          "tn": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.7143,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8333,
+          "binary_accuracy": 0.7143,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 20,
+            "fp": 8,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "date": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "number": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "eligibility": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "equivalent": {
+            "sample_count": 8,
+            "true_negative_count": 0,
+            "false_positive_count": 8,
+            "false_positive_rate": 1.0
+          },
+          "ambiguous": {
+            "sample_count": 2,
+            "predicted_low_similarity_or_discrepancy": 2
+          }
+        },
+        "same_language": {
+          "sample_count": 10,
+          "positive_count": 8,
+          "negative_count": 2,
+          "tp": 8,
+          "tn": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.8,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8889,
+          "binary_accuracy": 0.8,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "cross_language": {
+          "sample_count": 18,
+          "positive_count": 12,
+          "negative_count": 6,
+          "tp": 12,
+          "tn": 0,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8,
+          "binary_accuracy": 0.6667,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 12,
+            "fp": 6,
+            "fn": 0,
+            "tn": 0
+          }
+        }
+      },
+      "held_out": {
+        "overall": {
+          "sample_count": 82,
+          "positive_count": 60,
+          "negative_count": 22,
+          "tp": 60,
+          "tn": 0,
+          "fp": 22,
+          "fn": 0,
+          "precision": 0.7317,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8451,
+          "binary_accuracy": 0.7317,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 60,
+            "fp": 22,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "date": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "number": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "eligibility": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "equivalent": {
+            "sample_count": 22,
+            "true_negative_count": 0,
+            "false_positive_count": 22,
+            "false_positive_rate": 1.0
+          },
+          "ambiguous": {
+            "sample_count": 8,
+            "predicted_low_similarity_or_discrepancy": 8
+          }
+        },
+        "same_language": {
+          "sample_count": 21,
+          "positive_count": 16,
+          "negative_count": 5,
+          "tp": 16,
+          "tn": 0,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.7619,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8649,
+          "binary_accuracy": 0.7619,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 16,
+            "fp": 5,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "cross_language": {
+          "sample_count": 61,
+          "positive_count": 44,
+          "negative_count": 17,
+          "tp": 44,
+          "tn": 0,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.7213,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8381,
+          "binary_accuracy": 0.7213,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 44,
+            "fp": 17,
+            "fn": 0,
+            "tn": 0
+          }
+        }
+      }
+    },
+    "lexical_token_jaccard": {
+      "status": "completed",
+      "selected_threshold": 0.846254,
+      "threshold_selection": {
+        "selected_threshold": 0.846254,
+        "tied_optimal_count": 1,
+        "calibration_metrics": {
+          "sample_count": 28,
+          "positive_count": 20,
+          "negative_count": 8,
+          "tp": 20,
+          "tn": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.7143,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8333,
+          "binary_accuracy": 0.7143,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 20,
+            "fp": 8,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "tie_breaking_rule": "max(F1) -> max(binary_accuracy) -> min(equiv_fp_rate) -> median_threshold"
+      },
+      "calibration": {
+        "overall": {
+          "sample_count": 28,
+          "positive_count": 20,
+          "negative_count": 8,
+          "tp": 20,
+          "tn": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.7143,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8333,
+          "binary_accuracy": 0.7143,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 20,
+            "fp": 8,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "date": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "number": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "eligibility": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "equivalent": {
+            "sample_count": 8,
+            "true_negative_count": 0,
+            "false_positive_count": 8,
+            "false_positive_rate": 1.0
+          },
+          "ambiguous": {
+            "sample_count": 2,
+            "predicted_low_similarity_or_discrepancy": 2
+          }
+        },
+        "same_language": {
+          "sample_count": 10,
+          "positive_count": 8,
+          "negative_count": 2,
+          "tp": 8,
+          "tn": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.8,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8889,
+          "binary_accuracy": 0.8,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "cross_language": {
+          "sample_count": 18,
+          "positive_count": 12,
+          "negative_count": 6,
+          "tp": 12,
+          "tn": 0,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8,
+          "binary_accuracy": 0.6667,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 12,
+            "fp": 6,
+            "fn": 0,
+            "tn": 0
+          }
+        }
+      },
+      "held_out": {
+        "overall": {
+          "sample_count": 82,
+          "positive_count": 60,
+          "negative_count": 22,
+          "tp": 60,
+          "tn": 0,
+          "fp": 22,
+          "fn": 0,
+          "precision": 0.7317,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8451,
+          "binary_accuracy": 0.7317,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 60,
+            "fp": 22,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "date": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "number": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "eligibility": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "equivalent": {
+            "sample_count": 22,
+            "true_negative_count": 0,
+            "false_positive_count": 22,
+            "false_positive_rate": 1.0
+          },
+          "ambiguous": {
+            "sample_count": 8,
+            "predicted_low_similarity_or_discrepancy": 8
+          }
+        },
+        "same_language": {
+          "sample_count": 21,
+          "positive_count": 16,
+          "negative_count": 5,
+          "tp": 16,
+          "tn": 0,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.7619,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8649,
+          "binary_accuracy": 0.7619,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 16,
+            "fp": 5,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "cross_language": {
+          "sample_count": 61,
+          "positive_count": 44,
+          "negative_count": 17,
+          "tp": 44,
+          "tn": 0,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.7213,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8381,
+          "binary_accuracy": 0.7213,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 44,
+            "fp": 17,
+            "fn": 0,
+            "tn": 0
+          }
+        }
+      },
+      "distributions": {
+        "equivalent": {
+          "count": 30,
+          "mean": 0.18607,
+          "median": 0.09545,
+          "min": 0.0,
+          "max": 0.8
+        },
+        "amount": {
+          "count": 20,
+          "mean": 0.26629,
+          "median": 0.05322,
+          "min": 0.0,
+          "max": 0.84615
+        },
+        "date": {
+          "count": 20,
+          "mean": 0.26594,
+          "median": 0.06667,
+          "min": 0.0,
+          "max": 0.8
+        },
+        "number": {
+          "count": 20,
+          "mean": 0.21146,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.81818
+        },
+        "eligibility": {
+          "count": 20,
+          "mean": 0.20192,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.75
+        },
+        "ambiguous": {
+          "count": 10,
+          "mean": 0.04047,
+          "median": 0.02941,
+          "min": 0.0,
+          "max": 0.13333
+        },
+        "all_discrepancies": {
+          "count": 80,
+          "mean": 0.2364,
+          "median": 0.05882,
+          "min": 0.0,
+          "max": 0.84615
+        }
+      }
+    },
+    "lexical_char_3gram": {
+      "status": "completed",
+      "selected_threshold": 0.907792,
+      "threshold_selection": {
+        "selected_threshold": 0.907792,
+        "tied_optimal_count": 1,
+        "calibration_metrics": {
+          "sample_count": 28,
+          "positive_count": 20,
+          "negative_count": 8,
+          "tp": 20,
+          "tn": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.7143,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8333,
+          "binary_accuracy": 0.7143,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 20,
+            "fp": 8,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "tie_breaking_rule": "max(F1) -> max(binary_accuracy) -> min(equiv_fp_rate) -> median_threshold"
+      },
+      "calibration": {
+        "overall": {
+          "sample_count": 28,
+          "positive_count": 20,
+          "negative_count": 8,
+          "tp": 20,
+          "tn": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.7143,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8333,
+          "binary_accuracy": 0.7143,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 20,
+            "fp": 8,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "date": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "number": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "eligibility": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "equivalent": {
+            "sample_count": 8,
+            "true_negative_count": 0,
+            "false_positive_count": 8,
+            "false_positive_rate": 1.0
+          },
+          "ambiguous": {
+            "sample_count": 2,
+            "predicted_low_similarity_or_discrepancy": 2
+          }
+        },
+        "same_language": {
+          "sample_count": 10,
+          "positive_count": 8,
+          "negative_count": 2,
+          "tp": 8,
+          "tn": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.8,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8889,
+          "binary_accuracy": 0.8,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 0,
+            "tn": 0
+          }
+        },
+        "cross_language": {
+          "sample_count": 18,
+          "positive_count": 12,
+          "negative_count": 6,
+          "tp": 12,
+          "tn": 0,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8,
+          "binary_accuracy": 0.6667,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 12,
+            "fp": 6,
+            "fn": 0,
+            "tn": 0
+          }
+        }
+      },
+      "held_out": {
+        "overall": {
+          "sample_count": 82,
+          "positive_count": 60,
+          "negative_count": 22,
+          "tp": 58,
+          "tn": 0,
+          "fp": 22,
+          "fn": 2,
+          "precision": 0.725,
+          "recall": 0.9667,
+          "specificity": 0.0,
+          "f1": 0.8286,
+          "binary_accuracy": 0.7073,
+          "balanced_accuracy": 0.4833,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 58,
+            "fp": 22,
+            "fn": 2,
+            "tn": 0
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "date": {
+            "sample_count": 15,
+            "detected_count": 14,
+            "missed_count": 1,
+            "detection_rate": 0.9333
+          },
+          "number": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "eligibility": {
+            "sample_count": 15,
+            "detected_count": 14,
+            "missed_count": 1,
+            "detection_rate": 0.9333
+          },
+          "equivalent": {
+            "sample_count": 22,
+            "true_negative_count": 0,
+            "false_positive_count": 22,
+            "false_positive_rate": 1.0
+          },
+          "ambiguous": {
+            "sample_count": 8,
+            "predicted_low_similarity_or_discrepancy": 8
+          }
+        },
+        "same_language": {
+          "sample_count": 21,
+          "positive_count": 16,
+          "negative_count": 5,
+          "tp": 14,
+          "tn": 0,
+          "fp": 5,
+          "fn": 2,
+          "precision": 0.7368,
+          "recall": 0.875,
+          "specificity": 0.0,
+          "f1": 0.8,
+          "binary_accuracy": 0.6667,
+          "balanced_accuracy": 0.4375,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 14,
+            "fp": 5,
+            "fn": 2,
+            "tn": 0
+          }
+        },
+        "cross_language": {
+          "sample_count": 61,
+          "positive_count": 44,
+          "negative_count": 17,
+          "tp": 44,
+          "tn": 0,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.7213,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "f1": 0.8381,
+          "binary_accuracy": 0.7213,
+          "balanced_accuracy": 0.5,
+          "equivalent_pair_fp_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 44,
+            "fp": 17,
+            "fn": 0,
+            "tn": 0
+          }
+        }
+      },
+      "distributions": {
+        "equivalent": {
+          "count": 30,
+          "mean": 0.17641,
+          "median": 0.03979,
+          "min": 0.0,
+          "max": 0.82857
+        },
+        "amount": {
+          "count": 20,
+          "mean": 0.27681,
+          "median": 0.01841,
+          "min": 0.0,
+          "max": 0.9
+        },
+        "date": {
+          "count": 20,
+          "mean": 0.27924,
+          "median": 0.04171,
+          "min": 0.0,
+          "max": 0.92857
+        },
+        "number": {
+          "count": 20,
+          "mean": 0.25772,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.90769
+        },
+        "eligibility": {
+          "count": 20,
+          "mean": 0.2294,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.95522
+        },
+        "ambiguous": {
+          "count": 10,
+          "mean": 0.01596,
+          "median": 0.00714,
+          "min": 0.0,
+          "max": 0.04951
+        },
+        "all_discrepancies": {
+          "count": 80,
+          "mean": 0.26079,
+          "median": 0.02642,
+          "min": 0.0,
+          "max": 0.95522
+        }
+      }
+    },
+    "deterministic_verifier": {
+      "status": "completed",
+      "selected_threshold": null,
+      "note": "Evaluated on the same binary discrepancy task (REVIEW_REQUIRED excluded from positive discrepancy predictions and tracked separately).",
+      "calibration": {
+        "overall": {
+          "sample_count": 28,
+          "positive_count": 20,
+          "negative_count": 8,
+          "tp": 15,
+          "tn": 8,
+          "fp": 0,
+          "fn": 5,
+          "precision": 1.0,
+          "recall": 0.75,
+          "specificity": 1.0,
+          "f1": 0.8571,
+          "binary_accuracy": 0.8214,
+          "balanced_accuracy": 0.875,
+          "equivalent_pair_fp_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 5,
+            "tn": 8
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 5,
+            "detected_count": 4,
+            "missed_count": 1,
+            "detection_rate": 0.8
+          },
+          "date": {
+            "sample_count": 5,
+            "detected_count": 4,
+            "missed_count": 1,
+            "detection_rate": 0.8
+          },
+          "number": {
+            "sample_count": 5,
+            "detected_count": 3,
+            "missed_count": 2,
+            "detection_rate": 0.6
+          },
+          "eligibility": {
+            "sample_count": 5,
+            "detected_count": 4,
+            "missed_count": 1,
+            "detection_rate": 0.8
+          },
+          "equivalent": {
+            "sample_count": 8,
+            "true_negative_count": 8,
+            "false_positive_count": 0,
+            "false_positive_rate": 0.0
+          },
+          "ambiguous": {
+            "sample_count": 2,
+            "predicted_low_similarity_or_discrepancy": 0
+          }
+        },
+        "same_language": {
+          "sample_count": 10,
+          "positive_count": 8,
+          "negative_count": 2,
+          "tp": 8,
+          "tn": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "binary_accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "equivalent_pair_fp_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "tn": 2
+          }
+        },
+        "cross_language": {
+          "sample_count": 18,
+          "positive_count": 12,
+          "negative_count": 6,
+          "tp": 7,
+          "tn": 6,
+          "fp": 0,
+          "fn": 5,
+          "precision": 1.0,
+          "recall": 0.5833,
+          "specificity": 1.0,
+          "f1": 0.7368,
+          "binary_accuracy": 0.7222,
+          "balanced_accuracy": 0.7917,
+          "equivalent_pair_fp_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 5,
+            "tn": 6
+          }
+        }
+      },
+      "held_out": {
+        "overall": {
+          "sample_count": 82,
+          "positive_count": 60,
+          "negative_count": 22,
+          "tp": 50,
+          "tn": 22,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.8333,
+          "specificity": 1.0,
+          "f1": 0.9091,
+          "binary_accuracy": 0.878,
+          "balanced_accuracy": 0.9167,
+          "equivalent_pair_fp_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 50,
+            "fp": 0,
+            "fn": 10,
+            "tn": 22
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 15,
+            "detected_count": 14,
+            "missed_count": 1,
+            "detection_rate": 0.9333
+          },
+          "date": {
+            "sample_count": 15,
+            "detected_count": 13,
+            "missed_count": 2,
+            "detection_rate": 0.8667
+          },
+          "number": {
+            "sample_count": 15,
+            "detected_count": 12,
+            "missed_count": 3,
+            "detection_rate": 0.8
+          },
+          "eligibility": {
+            "sample_count": 15,
+            "detected_count": 11,
+            "missed_count": 4,
+            "detection_rate": 0.7333
+          },
+          "equivalent": {
+            "sample_count": 22,
+            "true_negative_count": 22,
+            "false_positive_count": 0,
+            "false_positive_rate": 0.0
+          },
+          "ambiguous": {
+            "sample_count": 8,
+            "predicted_low_similarity_or_discrepancy": 0
+          }
+        },
+        "same_language": {
+          "sample_count": 21,
+          "positive_count": 16,
+          "negative_count": 5,
+          "tp": 16,
+          "tn": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "binary_accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "equivalent_pair_fp_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 16,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5
+          }
+        },
+        "cross_language": {
+          "sample_count": 61,
+          "positive_count": 44,
+          "negative_count": 17,
+          "tp": 34,
+          "tn": 17,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.7727,
+          "specificity": 1.0,
+          "f1": 0.8718,
+          "binary_accuracy": 0.8361,
+          "balanced_accuracy": 0.8864,
+          "equivalent_pair_fp_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 34,
+            "fp": 0,
+            "fn": 10,
+            "tn": 17
+          }
+        }
+      },
+      "review_required_counts": {
+        "calibration_ambiguous_detected": 2,
+        "held_out_ambiguous_detected": 8,
+        "calibration_non_ambig_review_flags": 4,
+        "held_out_non_ambig_review_flags": 6
+      }
+    },
+    "param2_embedding_only": {
+      "status": "completed",
+      "selected_threshold": 0.927122,
+      "threshold_selection": {
+        "selected_threshold": 0.927122,
+        "tied_optimal_count": 1,
+        "calibration_metrics": {
+          "sample_count": 28,
+          "positive_count": 20,
+          "negative_count": 8,
+          "tp": 17,
+          "tn": 7,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.9444,
+          "recall": 0.85,
+          "specificity": 0.875,
+          "f1": 0.8947,
+          "binary_accuracy": 0.8571,
+          "balanced_accuracy": 0.8625,
+          "equivalent_pair_fp_rate": 0.125,
+          "confusion_matrix": {
+            "tp": 17,
+            "fp": 1,
+            "fn": 3,
+            "tn": 7
+          }
+        },
+        "tie_breaking_rule": "max(F1) -> max(binary_accuracy) -> min(equiv_fp_rate) -> median_threshold"
+      },
+      "calibration": {
+        "overall": {
+          "sample_count": 28,
+          "positive_count": 20,
+          "negative_count": 8,
+          "tp": 17,
+          "tn": 7,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.9444,
+          "recall": 0.85,
+          "specificity": 0.875,
+          "f1": 0.8947,
+          "binary_accuracy": 0.8571,
+          "balanced_accuracy": 0.8625,
+          "equivalent_pair_fp_rate": 0.125,
+          "confusion_matrix": {
+            "tp": 17,
+            "fp": 1,
+            "fn": 3,
+            "tn": 7
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "date": {
+            "sample_count": 5,
+            "detected_count": 3,
+            "missed_count": 2,
+            "detection_rate": 0.6
+          },
+          "number": {
+            "sample_count": 5,
+            "detected_count": 5,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "eligibility": {
+            "sample_count": 5,
+            "detected_count": 4,
+            "missed_count": 1,
+            "detection_rate": 0.8
+          },
+          "equivalent": {
+            "sample_count": 8,
+            "true_negative_count": 7,
+            "false_positive_count": 1,
+            "false_positive_rate": 0.125
+          },
+          "ambiguous": {
+            "sample_count": 2,
+            "predicted_low_similarity_or_discrepancy": 2
+          }
+        },
+        "same_language": {
+          "sample_count": 10,
+          "positive_count": 8,
+          "negative_count": 2,
+          "tp": 5,
+          "tn": 2,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.625,
+          "specificity": 1.0,
+          "f1": 0.7692,
+          "binary_accuracy": 0.7,
+          "balanced_accuracy": 0.8125,
+          "equivalent_pair_fp_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 3,
+            "tn": 2
+          }
+        },
+        "cross_language": {
+          "sample_count": 18,
+          "positive_count": 12,
+          "negative_count": 6,
+          "tp": 12,
+          "tn": 5,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9231,
+          "recall": 1.0,
+          "specificity": 0.8333,
+          "f1": 0.96,
+          "binary_accuracy": 0.9444,
+          "balanced_accuracy": 0.9167,
+          "equivalent_pair_fp_rate": 0.1667,
+          "confusion_matrix": {
+            "tp": 12,
+            "fp": 1,
+            "fn": 0,
+            "tn": 5
+          }
+        }
+      },
+      "held_out": {
+        "overall": {
+          "sample_count": 82,
+          "positive_count": 60,
+          "negative_count": 22,
+          "tp": 51,
+          "tn": 12,
+          "fp": 10,
+          "fn": 9,
+          "precision": 0.8361,
+          "recall": 0.85,
+          "specificity": 0.5455,
+          "f1": 0.843,
+          "binary_accuracy": 0.7683,
+          "balanced_accuracy": 0.6977,
+          "equivalent_pair_fp_rate": 0.4545,
+          "confusion_matrix": {
+            "tp": 51,
+            "fp": 10,
+            "fn": 9,
+            "tn": 12
+          }
+        },
+        "categories": {
+          "amount": {
+            "sample_count": 15,
+            "detected_count": 13,
+            "missed_count": 2,
+            "detection_rate": 0.8667
+          },
+          "date": {
+            "sample_count": 15,
+            "detected_count": 11,
+            "missed_count": 4,
+            "detection_rate": 0.7333
+          },
+          "number": {
+            "sample_count": 15,
+            "detected_count": 15,
+            "missed_count": 0,
+            "detection_rate": 1.0
+          },
+          "eligibility": {
+            "sample_count": 15,
+            "detected_count": 12,
+            "missed_count": 3,
+            "detection_rate": 0.8
+          },
+          "equivalent": {
+            "sample_count": 22,
+            "true_negative_count": 12,
+            "false_positive_count": 10,
+            "false_positive_rate": 0.4545
+          },
+          "ambiguous": {
+            "sample_count": 8,
+            "predicted_low_similarity_or_discrepancy": 7
+          }
+        },
+        "same_language": {
+          "sample_count": 21,
+          "positive_count": 16,
+          "negative_count": 5,
+          "tp": 9,
+          "tn": 4,
+          "fp": 1,
+          "fn": 7,
+          "precision": 0.9,
+          "recall": 0.5625,
+          "specificity": 0.8,
+          "f1": 0.6923,
+          "binary_accuracy": 0.619,
+          "balanced_accuracy": 0.6813,
+          "equivalent_pair_fp_rate": 0.2,
+          "confusion_matrix": {
+            "tp": 9,
+            "fp": 1,
+            "fn": 7,
+            "tn": 4
+          }
+        },
+        "cross_language": {
+          "sample_count": 61,
+          "positive_count": 44,
+          "negative_count": 17,
+          "tp": 42,
+          "tn": 8,
+          "fp": 9,
+          "fn": 2,
+          "precision": 0.8235,
+          "recall": 0.9545,
+          "specificity": 0.4706,
+          "f1": 0.8842,
+          "binary_accuracy": 0.8197,
+          "balanced_accuracy": 0.7126,
+          "equivalent_pair_fp_rate": 0.5294,
+          "confusion_matrix": {
+            "tp": 42,
+            "fp": 9,
+            "fn": 2,
+            "tn": 8
+          }
+        }
+      },
+      "distributions": {
+        "all_cases": {
+          "equivalent": {
+            "count": 30,
+            "mean": 0.93262,
+            "median": 0.93273,
+            "min": 0.84319,
+            "max": 0.99901
+          },
+          "amount": {
+            "count": 20,
+            "mean": 0.86526,
+            "median": 0.86973,
+            "min": 0.73047,
+            "max": 0.95308
+          },
+          "date": {
+            "count": 20,
+            "mean": 0.88936,
+            "median": 0.88948,
+            "min": 0.79242,
+            "max": 0.97876
+          },
+          "number": {
+            "count": 20,
+            "mean": 0.84753,
+            "median": 0.84798,
+            "min": 0.72524,
+            "max": 0.91882
+          },
+          "eligibility": {
+            "count": 20,
+            "mean": 0.87764,
+            "median": 0.88409,
+            "min": 0.7134,
+            "max": 0.96359
+          },
+          "ambiguous": {
+            "count": 10,
+            "mean": 0.82106,
+            "median": 0.82173,
+            "min": 0.72551,
+            "max": 0.93429
+          },
+          "all_discrepancies": {
+            "count": 80,
+            "mean": 0.86995,
+            "median": 0.8763,
+            "min": 0.7134,
+            "max": 0.97876
+          }
+        },
+        "held_out_only": {
+          "equivalent": {
+            "count": 22,
+            "mean": 0.92468,
+            "median": 0.9284,
+            "min": 0.84319,
+            "max": 0.99901
+          },
+          "amount": {
+            "count": 15,
+            "mean": 0.85923,
+            "median": 0.86377,
+            "min": 0.73047,
+            "max": 0.95308
+          },
+          "date": {
+            "count": 15,
+            "mean": 0.88873,
+            "median": 0.89141,
+            "min": 0.79242,
+            "max": 0.97876
+          },
+          "number": {
+            "count": 15,
+            "mean": 0.84529,
+            "median": 0.84032,
+            "min": 0.72524,
+            "max": 0.91409
+          },
+          "eligibility": {
+            "count": 15,
+            "mean": 0.8712,
+            "median": 0.87767,
+            "min": 0.7134,
+            "max": 0.96359
+          },
+          "ambiguous": {
+            "count": 8,
+            "mean": 0.81825,
+            "median": 0.81685,
+            "min": 0.72551,
+            "max": 0.93429
+          },
+          "all_discrepancies": {
+            "count": 60,
+            "mean": 0.86612,
+            "median": 0.8763,
+            "min": 0.7134,
+            "max": 0.97876
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "All 120 cases are synthetic; Tamil pairs carry bilingual_review_status='pending_manual_tamil_review'.",
+    "Paired-clause discrepancy classification does not measure upstream sentence segmentation or 1-to-1 Hungarian alignment errors.",
+    "End-to-end hybrid evaluation in evaluation/verification/results.json remains pending."
+  ],
+  "measured_at": "2026-12-17T06:13:18.455645+00:00"
+}

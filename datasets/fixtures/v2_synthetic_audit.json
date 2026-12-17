@@ -1,0 +1,36 @@
+{
+  "fixture_id": "v2-contract-synthetic-scholarship",
+  "synthetic": true,
+  "purpose": "API contract regression fixture",
+  "provenance": {
+    "source": "docs/API_CONTRACT.md#3-audit-request",
+    "labels": "docs/API_CONTRACT.md#4-audit-response",
+    "extract_boundaries": "Complete illustrative source and target excerpts supplied by the V2 contract"
+  },
+  "request": {
+    "source_text": "## Benefits\nThe scholarship amount is Rs. 50000.\nThe application fee is waived.",
+    "target_text": "## நிதியுதவி\nஉதவித்தொகை ரூ. 5000.",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_title": "Synthetic demonstration notice",
+    "target_title": "Controlled Tamil variant"
+  },
+  "expected_alignments": [
+    {"source_id": "s1", "target_id": "t1", "status": "matched", "finding_types": ["AMOUNT_MISMATCH"]},
+    {"source_id": "s2", "target_id": null, "status": "missing_target", "finding_types": ["MISSING_CLAUSE"]}
+  ],
+  "expected_coverage": {
+    "matched_count": 1,
+    "uncertain_count": 0,
+    "missing_source_counterpart_count": 1,
+    "extra_target_count": 0,
+    "source_total": 2,
+    "target_total": 1,
+    "reference_pct": 50.0,
+    "target_pct": 100.0,
+    "sections": [
+      {"section": "Benefits", "source_total": 2, "matched_count": 1, "reference_pct": 50.0}
+    ]
+  }
+}

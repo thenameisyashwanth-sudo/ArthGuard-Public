@@ -1,0 +1,74 @@
+{
+  "dataset_id": "arthguard-synthetic-en-ta-v1-held-out",
+  "dataset_sha256": "8d8163bba1b1f8683d11810f591d33d7da6f29a65d8f86e4f41e40537a295d7e",
+  "sample_counts": {
+    "cases": 6,
+    "source_clauses": 18,
+    "target_clauses": 18,
+    "gold_pairs": 16
+  },
+  "held_out_description": "Three disjoint held-out notice families. Each family contains two controlled cases.",
+  "calibration_description": "Library membership, workshop registration and seed distribution are reserved for calibration. Thresholds have not been fitted.",
+  "calibration_group_ids": [
+    "library-membership",
+    "workshop-registration",
+    "seed-distribution"
+  ],
+  "methods": {
+    "lexical": {
+      "status": "measured",
+      "thresholds": {
+        "candidate_threshold": 0.05,
+        "confident_threshold": 0.2,
+        "ambiguity_margin": 0.03
+      },
+      "metrics": {
+        "alignment_tp": 0,
+        "alignment_fp": 0,
+        "alignment_fn": 16,
+        "alignment_precision": null,
+        "alignment_recall": 0.0,
+        "alignment_f1": 0.0,
+        "gold_source_omissions": 2,
+        "detected_source_omissions": 2,
+        "omission_recall": 1.0,
+        "uncertain_pairs": 3,
+        "elapsed_ms": 6.19
+      },
+      "usage": null
+    },
+    "semantic": {
+      "thresholds": {
+        "candidate_threshold": 0.65,
+        "confident_threshold": 0.8,
+        "ambiguity_margin": 0.03
+      },
+      "metrics": {
+        "alignment_tp": 16,
+        "alignment_fp": 0,
+        "alignment_fn": 0,
+        "alignment_precision": 1.0,
+        "alignment_recall": 1.0,
+        "alignment_f1": 1.0,
+        "gold_source_omissions": 2,
+        "detected_source_omissions": 1,
+        "omission_recall": 0.5,
+        "uncertain_pairs": 1,
+        "elapsed_ms": 2741.72
+      },
+      "usage": {
+        "successful_batches": 6,
+        "prompt_tokens": 377,
+        "total_tokens": 377,
+        "cost": 0.037700000000000004
+      },
+      "status": "measured"
+    }
+  },
+  "limitations": [
+    "Scores are micro-averaged over confident one-to-one matches.",
+    "Omission recall counts only source-only predictions for gold-unmatched source clauses.",
+    "Latency includes scoring and assignment. Semantic latency also includes provider calls.",
+    "Provider usage covers successful batches with reported fields. Retry billing is unknown."
+  ]
+}

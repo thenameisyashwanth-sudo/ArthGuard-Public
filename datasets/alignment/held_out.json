@@ -1,0 +1,217 @@
+{
+  "dataset_id": "arthguard-synthetic-en-ta-v1-held-out",
+  "split": "held-out",
+  "provenance": {
+    "origin": "Bilingual synthetic public notices authored for this evaluation",
+    "synthetic": true,
+    "source_language": "en",
+    "target_language": "ta",
+    "label_review": "Manually specified from the authored pairs and controlled edits. Independent bilingual review pending."
+  },
+  "held_out_description": "Three disjoint held-out notice families. Each family contains two controlled cases.",
+  "calibration_description": "Library membership, workshop registration and seed distribution are reserved for calibration. Thresholds have not been fitted.",
+  "calibration_group_ids": [
+    "library-membership",
+    "workshop-registration",
+    "seed-distribution"
+  ],
+  "cases": [
+    {
+      "case_id": "mobile-clinic-faithful",
+      "group_id": "mobile-clinic",
+      "source_title": "Mobile eye clinic",
+      "target_title": "Mobile eye clinic (faithful)",
+      "scenario_tags": [
+        "faithful_translation"
+      ],
+      "source_clauses": [
+        "The eye examination fee is INR 200.",
+        "The mobile clinic will visit on August 18, 2027.",
+        "Children must be accompanied by an adult."
+      ],
+      "target_clauses": [
+        "கண் பரிசோதனைக் கட்டணம் ரூ. 200.",
+        "நடமாடும் மருத்துவ முகாம் 2027 ஆகஸ்ட் 18 அன்று வரும்.",
+        "குழந்தைகளுடன் ஒரு பெரியவர் வர வேண்டும்."
+      ],
+      "matches": [
+        [1, 1],
+        [2, 2],
+        [3, 3]
+      ],
+      "missing_source_clauses": [],
+      "extra_target_clauses": [],
+      "fact_changes": []
+    },
+    {
+      "case_id": "mobile-clinic-amount-date-reordered",
+      "group_id": "mobile-clinic",
+      "source_title": "Mobile eye clinic",
+      "target_title": "Mobile eye clinic (amount-date-reordered)",
+      "scenario_tags": [
+        "amount_change",
+        "date_change",
+        "reordered"
+      ],
+      "source_clauses": [
+        "The eye examination fee is INR 200.",
+        "The mobile clinic will visit on August 18, 2027.",
+        "Children must be accompanied by an adult."
+      ],
+      "target_clauses": [
+        "நடமாடும் மருத்துவ முகாம் 2027 ஆகஸ்ட் 21 அன்று வரும்.",
+        "குழந்தைகளுடன் ஒரு பெரியவர் வர வேண்டும்.",
+        "கண் பரிசோதனைக் கட்டணம் ரூ. 350."
+      ],
+      "matches": [
+        [1, 3],
+        [2, 1],
+        [3, 2]
+      ],
+      "missing_source_clauses": [],
+      "extra_target_clauses": [],
+      "fact_changes": [
+        {
+          "source": 1,
+          "target": 3,
+          "type": "amount",
+          "source_value": "INR 200",
+          "target_value": "INR 350"
+        },
+        {
+          "source": 2,
+          "target": 1,
+          "type": "date",
+          "source_value": "2027-08-18",
+          "target_value": "2027-08-21"
+        }
+      ]
+    },
+    {
+      "case_id": "recycling-drive-reordered",
+      "group_id": "recycling-drive",
+      "source_title": "Neighbourhood recycling drive",
+      "target_title": "Neighbourhood recycling drive (reordered)",
+      "scenario_tags": [
+        "faithful_translation",
+        "reordered"
+      ],
+      "source_clauses": [
+        "Put clean glass bottles in the green bin.",
+        "Do not bring used batteries.",
+        "Volunteers will weigh the collected glass."
+      ],
+      "target_clauses": [
+        "சேகரிக்கப்பட்ட கண்ணாடியைத் தன்னார்வலர்கள் எடை போடுவார்கள்.",
+        "சுத்தமான கண்ணாடிப் பாட்டில்களைப் பச்சை நிறத் தொட்டியில் போடுங்கள்.",
+        "பயன்படுத்திய மின்கலங்களைக் கொண்டு வர வேண்டாம்."
+      ],
+      "matches": [
+        [1, 2],
+        [2, 3],
+        [3, 1]
+      ],
+      "missing_source_clauses": [],
+      "extra_target_clauses": [],
+      "fact_changes": []
+    },
+    {
+      "case_id": "recycling-drive-missing-extra",
+      "group_id": "recycling-drive",
+      "source_title": "Neighbourhood recycling drive",
+      "target_title": "Neighbourhood recycling drive (missing-extra)",
+      "scenario_tags": [
+        "missing",
+        "extra"
+      ],
+      "source_clauses": [
+        "Put clean glass bottles in the green bin.",
+        "Do not bring used batteries.",
+        "Volunteers will weigh the collected glass."
+      ],
+      "target_clauses": [
+        "சுத்தமான கண்ணாடிப் பாட்டில்களைப் பச்சை நிறத் தொட்டியில் போடுங்கள்.",
+        "நுழைவாயிலில் குடிநீர் கிடைக்கும்.",
+        "சேகரிக்கப்பட்ட கண்ணாடியைத் தன்னார்வலர்கள் எடை போடுவார்கள்."
+      ],
+      "matches": [
+        [1, 1],
+        [3, 3]
+      ],
+      "missing_source_clauses": [
+        2
+      ],
+      "extra_target_clauses": [
+        2
+      ],
+      "fact_changes": []
+    },
+    {
+      "case_id": "solar-rebate-eligibility",
+      "group_id": "solar-rebate",
+      "source_title": "Community solar rebate",
+      "target_title": "Community solar rebate (eligibility)",
+      "scenario_tags": [
+        "eligibility_change"
+      ],
+      "source_clauses": [
+        "Only owner-occupiers qualify for the solar rebate.",
+        "Attach a recent electricity bill to your application.",
+        "The information desk is open on Tuesdays."
+      ],
+      "target_clauses": [
+        "தங்கள் சொந்த வீட்டில் வசிப்பவர்களும் வாடகைக்குக் குடியிருப்பவர்களும் சூரிய மின்சார மானியத்தைப் பெறத் தகுதியுடையவர்கள்.",
+        "சமீபத்திய மின் கட்டண ரசீதை விண்ணப்பத்துடன் இணைக்கவும்.",
+        "தகவல் உதவி மையம் செவ்வாய்க்கிழமைகளில் திறந்திருக்கும்."
+      ],
+      "matches": [
+        [1, 1],
+        [2, 2],
+        [3, 3]
+      ],
+      "missing_source_clauses": [],
+      "extra_target_clauses": [],
+      "fact_changes": [
+        {
+          "source": 1,
+          "target": 1,
+          "type": "eligibility",
+          "source_value": "Only owner-occupiers qualify",
+          "target_value": "Owner-occupiers and tenants qualify"
+        }
+      ]
+    },
+    {
+      "case_id": "solar-rebate-missing-extra-reordered",
+      "group_id": "solar-rebate",
+      "source_title": "Community solar rebate",
+      "target_title": "Community solar rebate (missing-extra-reordered)",
+      "scenario_tags": [
+        "missing",
+        "extra",
+        "reordered"
+      ],
+      "source_clauses": [
+        "Only owner-occupiers qualify for the solar rebate.",
+        "Attach a recent electricity bill to your application.",
+        "The information desk is open on Tuesdays."
+      ],
+      "target_clauses": [
+        "தகவல் உதவி மையம் செவ்வாய்க்கிழமைகளில் திறந்திருக்கும்.",
+        "தங்கள் சொந்த வீட்டில் வசிப்பவர்கள் மட்டுமே சூரிய மின்சார மானியத்தைப் பெறத் தகுதியுடையவர்கள்.",
+        "விண்ணப்பப் படிவம் தமிழிலும் கிடைக்கும்."
+      ],
+      "matches": [
+        [1, 2],
+        [3, 1]
+      ],
+      "missing_source_clauses": [
+        2
+      ],
+      "extra_target_clauses": [
+        3
+      ],
+      "fact_changes": []
+    }
+  ]
+}

@@ -1,0 +1,749 @@
+[
+  {
+    "case_id": "mobile-clinic-faithful",
+    "group_id": "mobile-clinic",
+    "language_pair": "en->ta",
+    "document_type": "government",
+    "segmentation_preserved": true,
+    "exact_finding_set_match": true,
+    "alignment_failures": [],
+    "verification_failures": [],
+    "audit_response": {
+      "source_title": "Mobile eye clinic",
+      "target_title": "Mobile eye clinic (faithful)",
+      "source_url": null,
+      "target_url": null,
+      "source_revision": null,
+      "target_revision": null,
+      "document_type": "government",
+      "source_language": "en",
+      "target_language": "ta",
+      "source_clauses": [
+        {
+          "id": "s1",
+          "text": "The eye examination fee is INR 200.",
+          "section": null
+        },
+        {
+          "id": "s2",
+          "text": "The mobile clinic will visit on August 18, 2027.",
+          "section": null
+        },
+        {
+          "id": "s3",
+          "text": "Children must be accompanied by an adult.",
+          "section": null
+        }
+      ],
+      "target_clauses": [
+        {
+          "id": "t1",
+          "text": "கண் பரிசோதனைக் கட்டணம் ரூ. 200.",
+          "section": null
+        },
+        {
+          "id": "t2",
+          "text": "நடமாடும் மருத்துவ முகாம் 2027 ஆகஸ்ட் 18 அன்று வரும்.",
+          "section": null
+        },
+        {
+          "id": "t3",
+          "text": "குழந்தைகளுடன் ஒரு பெரியவர் வர வேண்டும்.",
+          "section": null
+        }
+      ],
+      "similarity_matrix": [
+        [
+          0.952974923258901,
+          0.5720459587405169,
+          0.4482845527989283
+        ],
+        [
+          0.5632973465808838,
+          0.9042149917526424,
+          0.416743469557948
+        ],
+        [
+          0.5615866175396829,
+          0.5237022880175601,
+          0.8347009267752116
+        ]
+      ],
+      "alignments": [
+        {
+          "source_id": "s1",
+          "target_id": "t1",
+          "source_text": "The eye examination fee is INR 200.",
+          "target_text": "கண் பரிசோதனைக் கட்டணம் ரூ. 200.",
+          "similarity": 0.952974923258901,
+          "status": "matched",
+          "findings": []
+        },
+        {
+          "source_id": "s2",
+          "target_id": "t2",
+          "source_text": "The mobile clinic will visit on August 18, 2027.",
+          "target_text": "நடமாடும் மருத்துவ முகாம் 2027 ஆகஸ்ட் 18 அன்று வரும்.",
+          "similarity": 0.9042149917526424,
+          "status": "matched",
+          "findings": []
+        },
+        {
+          "source_id": "s3",
+          "target_id": "t3",
+          "source_text": "Children must be accompanied by an adult.",
+          "target_text": "குழந்தைகளுடன் ஒரு பெரியவர் வர வேண்டும்.",
+          "similarity": 0.8347009267752116,
+          "status": "matched",
+          "findings": []
+        }
+      ],
+      "coverage": {
+        "matched_count": 3,
+        "uncertain_count": 0,
+        "missing_source_counterpart_count": 0,
+        "extra_target_count": 0,
+        "source_total": 3,
+        "target_total": 3,
+        "reference_pct": 100.0,
+        "target_pct": 100.0,
+        "sections": []
+      },
+      "warnings": []
+    }
+  },
+  {
+    "case_id": "mobile-clinic-amount-date-reordered",
+    "group_id": "mobile-clinic",
+    "language_pair": "en->ta",
+    "document_type": "government",
+    "segmentation_preserved": true,
+    "exact_finding_set_match": true,
+    "alignment_failures": [],
+    "verification_failures": [],
+    "audit_response": {
+      "source_title": "Mobile eye clinic",
+      "target_title": "Mobile eye clinic (amount-date-reordered)",
+      "source_url": null,
+      "target_url": null,
+      "source_revision": null,
+      "target_revision": null,
+      "document_type": "government",
+      "source_language": "en",
+      "target_language": "ta",
+      "source_clauses": [
+        {
+          "id": "s1",
+          "text": "The eye examination fee is INR 200.",
+          "section": null
+        },
+        {
+          "id": "s2",
+          "text": "The mobile clinic will visit on August 18, 2027.",
+          "section": null
+        },
+        {
+          "id": "s3",
+          "text": "Children must be accompanied by an adult.",
+          "section": null
+        }
+      ],
+      "target_clauses": [
+        {
+          "id": "t1",
+          "text": "நடமாடும் மருத்துவ முகாம் 2027 ஆகஸ்ட் 21 அன்று வரும்.",
+          "section": null
+        },
+        {
+          "id": "t2",
+          "text": "குழந்தைகளுடன் ஒரு பெரியவர் வர வேண்டும்.",
+          "section": null
+        },
+        {
+          "id": "t3",
+          "text": "கண் பரிசோதனைக் கட்டணம் ரூ. 350.",
+          "section": null
+        }
+      ],
+      "similarity_matrix": [
+        [
+          0.5813747181239234,
+          0.4482845527989283,
+          0.8711333270777306
+        ],
+        [
+          0.8631858121404096,
+          0.416743469557948,
+          0.5706066581053238
+        ],
+        [
+          0.5232338364915841,
+          0.8347009267752116,
+          0.5719576627058197
+        ]
+      ],
+      "alignments": [
+        {
+          "source_id": "s1",
+          "target_id": "t3",
+          "source_text": "The eye examination fee is INR 200.",
+          "target_text": "கண் பரிசோதனைக் கட்டணம் ரூ. 350.",
+          "similarity": 0.8711333270777306,
+          "status": "matched",
+          "findings": [
+            {
+              "type": "AMOUNT_MISMATCH",
+              "severity": "high",
+              "source_value": "200 INR",
+              "target_value": "350 INR",
+              "explanation": "Comparable financial amount differs (200 INR vs 350 INR); verify the original documents.",
+              "rights_impact": "BENEFIT"
+            }
+          ]
+        },
+        {
+          "source_id": "s2",
+          "target_id": "t1",
+          "source_text": "The mobile clinic will visit on August 18, 2027.",
+          "target_text": "நடமாடும் மருத்துவ முகாம் 2027 ஆகஸ்ட் 21 அன்று வரும்.",
+          "similarity": 0.8631858121404096,
+          "status": "matched",
+          "findings": [
+            {
+              "type": "DATE_MISMATCH",
+              "severity": "high",
+              "source_value": "2027-08-18",
+              "target_value": "2027-08-21",
+              "explanation": "Comparable date differs (2027-08-18 vs 2027-08-21); confirm the authoritative deadline or date.",
+              "rights_impact": null
+            }
+          ]
+        },
+        {
+          "source_id": "s3",
+          "target_id": "t2",
+          "source_text": "Children must be accompanied by an adult.",
+          "target_text": "குழந்தைகளுடன் ஒரு பெரியவர் வர வேண்டும்.",
+          "similarity": 0.8347009267752116,
+          "status": "matched",
+          "findings": []
+        }
+      ],
+      "coverage": {
+        "matched_count": 3,
+        "uncertain_count": 0,
+        "missing_source_counterpart_count": 0,
+        "extra_target_count": 0,
+        "source_total": 3,
+        "target_total": 3,
+        "reference_pct": 100.0,
+        "target_pct": 100.0,
+        "sections": []
+      },
+      "warnings": []
+    }
+  },
+  {
+    "case_id": "recycling-drive-reordered",
+    "group_id": "recycling-drive",
+    "language_pair": "en->ta",
+    "document_type": "government",
+    "segmentation_preserved": true,
+    "exact_finding_set_match": true,
+    "alignment_failures": [],
+    "verification_failures": [],
+    "audit_response": {
+      "source_title": "Neighbourhood recycling drive",
+      "target_title": "Neighbourhood recycling drive (reordered)",
+      "source_url": null,
+      "target_url": null,
+      "source_revision": null,
+      "target_revision": null,
+      "document_type": "government",
+      "source_language": "en",
+      "target_language": "ta",
+      "source_clauses": [
+        {
+          "id": "s1",
+          "text": "Put clean glass bottles in the green bin.",
+          "section": null
+        },
+        {
+          "id": "s2",
+          "text": "Do not bring used batteries.",
+          "section": null
+        },
+        {
+          "id": "s3",
+          "text": "Volunteers will weigh the collected glass.",
+          "section": null
+        }
+      ],
+      "target_clauses": [
+        {
+          "id": "t1",
+          "text": "சேகரிக்கப்பட்ட கண்ணாடியைத் தன்னார்வலர்கள் எடை போடுவார்கள்.",
+          "section": null
+        },
+        {
+          "id": "t2",
+          "text": "சுத்தமான கண்ணாடிப் பாட்டில்களைப் பச்சை நிறத் தொட்டியில் போடுங்கள்.",
+          "section": null
+        },
+        {
+          "id": "t3",
+          "text": "பயன்படுத்திய மின்கலங்களைக் கொண்டு வர வேண்டாம்.",
+          "section": null
+        }
+      ],
+      "similarity_matrix": [
+        [
+          0.7141080850860653,
+          0.8794450183474788,
+          0.6136630366864717
+        ],
+        [
+          0.5914706015192064,
+          0.6220684451715265,
+          0.9474751746357992
+        ],
+        [
+          0.9072361637066558,
+          0.7140625774409276,
+          0.5455276839687625
+        ]
+      ],
+      "alignments": [
+        {
+          "source_id": "s1",
+          "target_id": "t2",
+          "source_text": "Put clean glass bottles in the green bin.",
+          "target_text": "சுத்தமான கண்ணாடிப் பாட்டில்களைப் பச்சை நிறத் தொட்டியில் போடுங்கள்.",
+          "similarity": 0.8794450183474788,
+          "status": "matched",
+          "findings": []
+        },
+        {
+          "source_id": "s2",
+          "target_id": "t3",
+          "source_text": "Do not bring used batteries.",
+          "target_text": "பயன்படுத்திய மின்கலங்களைக் கொண்டு வர வேண்டாம்.",
+          "similarity": 0.9474751746357992,
+          "status": "matched",
+          "findings": []
+        },
+        {
+          "source_id": "s3",
+          "target_id": "t1",
+          "source_text": "Volunteers will weigh the collected glass.",
+          "target_text": "சேகரிக்கப்பட்ட கண்ணாடியைத் தன்னார்வலர்கள் எடை போடுவார்கள்.",
+          "similarity": 0.9072361637066558,
+          "status": "matched",
+          "findings": []
+        }
+      ],
+      "coverage": {
+        "matched_count": 3,
+        "uncertain_count": 0,
+        "missing_source_counterpart_count": 0,
+        "extra_target_count": 0,
+        "source_total": 3,
+        "target_total": 3,
+        "reference_pct": 100.0,
+        "target_pct": 100.0,
+        "sections": []
+      },
+      "warnings": []
+    }
+  },
+  {
+    "case_id": "recycling-drive-missing-extra",
+    "group_id": "recycling-drive",
+    "language_pair": "en->ta",
+    "document_type": "government",
+    "segmentation_preserved": true,
+    "exact_finding_set_match": true,
+    "alignment_failures": [],
+    "verification_failures": [],
+    "audit_response": {
+      "source_title": "Neighbourhood recycling drive",
+      "target_title": "Neighbourhood recycling drive (missing-extra)",
+      "source_url": null,
+      "target_url": null,
+      "source_revision": null,
+      "target_revision": null,
+      "document_type": "government",
+      "source_language": "en",
+      "target_language": "ta",
+      "source_clauses": [
+        {
+          "id": "s1",
+          "text": "Put clean glass bottles in the green bin.",
+          "section": null
+        },
+        {
+          "id": "s2",
+          "text": "Do not bring used batteries.",
+          "section": null
+        },
+        {
+          "id": "s3",
+          "text": "Volunteers will weigh the collected glass.",
+          "section": null
+        }
+      ],
+      "target_clauses": [
+        {
+          "id": "t1",
+          "text": "சுத்தமான கண்ணாடிப் பாட்டில்களைப் பச்சை நிறத் தொட்டியில் போடுங்கள்.",
+          "section": null
+        },
+        {
+          "id": "t2",
+          "text": "நுழைவாயிலில் குடிநீர் கிடைக்கும்.",
+          "section": null
+        },
+        {
+          "id": "t3",
+          "text": "சேகரிக்கப்பட்ட கண்ணாடியைத் தன்னார்வலர்கள் எடை போடுவார்கள்.",
+          "section": null
+        }
+      ],
+      "similarity_matrix": [
+        [
+          0.8794450183474788,
+          0.5399400012835991,
+          0.7141080850860653
+        ],
+        [
+          0.6220684451715265,
+          0.5560103990532393,
+          0.5914706015192064
+        ],
+        [
+          0.7140625774409276,
+          0.5402382272754027,
+          0.9072361637066558
+        ]
+      ],
+      "alignments": [
+        {
+          "source_id": "s1",
+          "target_id": "t1",
+          "source_text": "Put clean glass bottles in the green bin.",
+          "target_text": "சுத்தமான கண்ணாடிப் பாட்டில்களைப் பச்சை நிறத் தொட்டியில் போடுங்கள்.",
+          "similarity": 0.8794450183474788,
+          "status": "matched",
+          "findings": []
+        },
+        {
+          "source_id": "s2",
+          "target_id": null,
+          "source_text": "Do not bring used batteries.",
+          "target_text": null,
+          "similarity": null,
+          "status": "missing_target",
+          "findings": [
+            {
+              "type": "MISSING_CLAUSE",
+              "severity": "medium",
+              "source_value": null,
+              "target_value": null,
+              "explanation": "No confident counterpart found. Review the complete versions.",
+              "rights_impact": null
+            }
+          ]
+        },
+        {
+          "source_id": "s3",
+          "target_id": "t3",
+          "source_text": "Volunteers will weigh the collected glass.",
+          "target_text": "சேகரிக்கப்பட்ட கண்ணாடியைத் தன்னார்வலர்கள் எடை போடுவார்கள்.",
+          "similarity": 0.9072361637066558,
+          "status": "matched",
+          "findings": []
+        },
+        {
+          "source_id": null,
+          "target_id": "t2",
+          "source_text": null,
+          "target_text": "நுழைவாயிலில் குடிநீர் கிடைக்கும்.",
+          "similarity": null,
+          "status": "extra_target",
+          "findings": [
+            {
+              "type": "EXTRA_CLAUSE",
+              "severity": "info",
+              "source_value": null,
+              "target_value": null,
+              "explanation": "This target clause has no confidently aligned reference clause.",
+              "rights_impact": null
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "matched_count": 2,
+        "uncertain_count": 0,
+        "missing_source_counterpart_count": 1,
+        "extra_target_count": 1,
+        "source_total": 3,
+        "target_total": 3,
+        "reference_pct": 66.7,
+        "target_pct": 66.7,
+        "sections": []
+      },
+      "warnings": [
+        "Review uncertain and unmatched clauses in context. Split or merged clauses can affect one-to-one alignment."
+      ]
+    }
+  },
+  {
+    "case_id": "solar-rebate-eligibility",
+    "group_id": "solar-rebate",
+    "language_pair": "en->ta",
+    "document_type": "government",
+    "segmentation_preserved": true,
+    "exact_finding_set_match": false,
+    "alignment_failures": [],
+    "verification_failures": [
+      {
+        "kind": "missed_discrepancy_on_aligned_pair",
+        "pair": [
+          1,
+          1
+        ],
+        "expected_type": "ELIGIBILITY_MISMATCH",
+        "source_text": "Only owner-occupiers qualify for the solar rebate.",
+        "target_text": "தங்கள் சொந்த வீட்டில் வசிப்பவர்களும் வாடகைக்குக் குடியிருப்பவர்களும் சூரிய மின்சார மானியத்தைப் பெறத் தகுதியுடையவர்கள்."
+      }
+    ],
+    "audit_response": {
+      "source_title": "Community solar rebate",
+      "target_title": "Community solar rebate (eligibility)",
+      "source_url": null,
+      "target_url": null,
+      "source_revision": null,
+      "target_revision": null,
+      "document_type": "government",
+      "source_language": "en",
+      "target_language": "ta",
+      "source_clauses": [
+        {
+          "id": "s1",
+          "text": "Only owner-occupiers qualify for the solar rebate.",
+          "section": null
+        },
+        {
+          "id": "s2",
+          "text": "Attach a recent electricity bill to your application.",
+          "section": null
+        },
+        {
+          "id": "s3",
+          "text": "The information desk is open on Tuesdays.",
+          "section": null
+        }
+      ],
+      "target_clauses": [
+        {
+          "id": "t1",
+          "text": "தங்கள் சொந்த வீட்டில் வசிப்பவர்களும் வாடகைக்குக் குடியிருப்பவர்களும் சூரிய மின்சார மானியத்தைப் பெறத் தகுதியுடையவர்கள்.",
+          "section": null
+        },
+        {
+          "id": "t2",
+          "text": "சமீபத்திய மின் கட்டண ரசீதை விண்ணப்பத்துடன் இணைக்கவும்.",
+          "section": null
+        },
+        {
+          "id": "t3",
+          "text": "தகவல் உதவி மையம் செவ்வாய்க்கிழமைகளில் திறந்திருக்கும்.",
+          "section": null
+        }
+      ],
+      "similarity_matrix": [
+        [
+          0.8451021779133054,
+          0.5484299873983839,
+          0.5111211868167247
+        ],
+        [
+          0.6451850302433245,
+          0.8851216088854692,
+          0.4990706396822794
+        ],
+        [
+          0.48682707008145987,
+          0.4642953530970282,
+          0.877879713693475
+        ]
+      ],
+      "alignments": [
+        {
+          "source_id": "s1",
+          "target_id": "t1",
+          "source_text": "Only owner-occupiers qualify for the solar rebate.",
+          "target_text": "தங்கள் சொந்த வீட்டில் வசிப்பவர்களும் வாடகைக்குக் குடியிருப்பவர்களும் சூரிய மின்சார மானியத்தைப் பெறத் தகுதியுடையவர்கள்.",
+          "similarity": 0.8451021779133054,
+          "status": "matched",
+          "findings": []
+        },
+        {
+          "source_id": "s2",
+          "target_id": "t2",
+          "source_text": "Attach a recent electricity bill to your application.",
+          "target_text": "சமீபத்திய மின் கட்டண ரசீதை விண்ணப்பத்துடன் இணைக்கவும்.",
+          "similarity": 0.8851216088854692,
+          "status": "matched",
+          "findings": []
+        },
+        {
+          "source_id": "s3",
+          "target_id": "t3",
+          "source_text": "The information desk is open on Tuesdays.",
+          "target_text": "தகவல் உதவி மையம் செவ்வாய்க்கிழமைகளில் திறந்திருக்கும்.",
+          "similarity": 0.877879713693475,
+          "status": "matched",
+          "findings": []
+        }
+      ],
+      "coverage": {
+        "matched_count": 3,
+        "uncertain_count": 0,
+        "missing_source_counterpart_count": 0,
+        "extra_target_count": 0,
+        "source_total": 3,
+        "target_total": 3,
+        "reference_pct": 100.0,
+        "target_pct": 100.0,
+        "sections": []
+      },
+      "warnings": []
+    }
+  },
+  {
+    "case_id": "solar-rebate-missing-extra-reordered",
+    "group_id": "solar-rebate",
+    "language_pair": "en->ta",
+    "document_type": "government",
+    "segmentation_preserved": true,
+    "exact_finding_set_match": false,
+    "alignment_failures": [],
+    "verification_failures": [],
+    "audit_response": {
+      "source_title": "Community solar rebate",
+      "target_title": "Community solar rebate (missing-extra-reordered)",
+      "source_url": null,
+      "target_url": null,
+      "source_revision": null,
+      "target_revision": null,
+      "document_type": "government",
+      "source_language": "en",
+      "target_language": "ta",
+      "source_clauses": [
+        {
+          "id": "s1",
+          "text": "Only owner-occupiers qualify for the solar rebate.",
+          "section": null
+        },
+        {
+          "id": "s2",
+          "text": "Attach a recent electricity bill to your application.",
+          "section": null
+        },
+        {
+          "id": "s3",
+          "text": "The information desk is open on Tuesdays.",
+          "section": null
+        }
+      ],
+      "target_clauses": [
+        {
+          "id": "t1",
+          "text": "தகவல் உதவி மையம் செவ்வாய்க்கிழமைகளில் திறந்திருக்கும்.",
+          "section": null
+        },
+        {
+          "id": "t2",
+          "text": "தங்கள் சொந்த வீட்டில் வசிப்பவர்கள் மட்டுமே சூரிய மின்சார மானியத்தைப் பெறத் தகுதியுடையவர்கள்.",
+          "section": null
+        },
+        {
+          "id": "t3",
+          "text": "விண்ணப்பப் படிவம் தமிழிலும் கிடைக்கும்.",
+          "section": null
+        }
+      ],
+      "similarity_matrix": [
+        [
+          0.5111211868167247,
+          0.8809951308775874,
+          0.5355996729787104
+        ],
+        [
+          0.4990706396822794,
+          0.6451534381325291,
+          0.6662630878829814
+        ],
+        [
+          0.877879713693475,
+          0.48154088856072663,
+          0.6075509349300864
+        ]
+      ],
+      "alignments": [
+        {
+          "source_id": "s1",
+          "target_id": "t2",
+          "source_text": "Only owner-occupiers qualify for the solar rebate.",
+          "target_text": "தங்கள் சொந்த வீட்டில் வசிப்பவர்கள் மட்டுமே சூரிய மின்சார மானியத்தைப் பெறத் தகுதியுடையவர்கள்.",
+          "similarity": 0.8809951308775874,
+          "status": "matched",
+          "findings": []
+        },
+        {
+          "source_id": "s2",
+          "target_id": "t3",
+          "source_text": "Attach a recent electricity bill to your application.",
+          "target_text": "விண்ணப்பப் படிவம் தமிழிலும் கிடைக்கும்.",
+          "similarity": 0.6662630878829814,
+          "status": "uncertain",
+          "findings": [
+            {
+              "type": "REVIEW_REQUIRED",
+              "severity": "info",
+              "source_value": null,
+              "target_value": null,
+              "explanation": "Review both clauses. The alignment is ambiguous or has low confidence.",
+              "rights_impact": null
+            }
+          ]
+        },
+        {
+          "source_id": "s3",
+          "target_id": "t1",
+          "source_text": "The information desk is open on Tuesdays.",
+          "target_text": "தகவல் உதவி மையம் செவ்வாய்க்கிழமைகளில் திறந்திருக்கும்.",
+          "similarity": 0.877879713693475,
+          "status": "matched",
+          "findings": []
+        }
+      ],
+      "coverage": {
+        "matched_count": 2,
+        "uncertain_count": 1,
+        "missing_source_counterpart_count": 0,
+        "extra_target_count": 0,
+        "source_total": 3,
+        "target_total": 3,
+        "reference_pct": 66.7,
+        "target_pct": 66.7,
+        "sections": []
+      },
+      "warnings": [
+        "Review uncertain and unmatched clauses in context. Split or merged clauses can affect one-to-one alignment."
+      ]
+    }
+  }
+]

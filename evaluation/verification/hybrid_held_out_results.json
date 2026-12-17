@@ -1,0 +1,193 @@
+{
+  "status": "live_measured",
+  "evaluation_scope": "document_level_end_to_end_hybrid",
+  "model": "param2-embedding",
+  "dataset_id": "arthguard-synthetic-en-ta-v1-held-out",
+  "dataset_sha256": "8d8163bba1b1f8683d11810f591d33d7da6f29a65d8f86e4f41e40537a295d7e",
+  "split": "held-out",
+  "thresholds": {
+    "candidate_threshold": 0.65,
+    "confident_threshold": 0.8,
+    "ambiguity_margin": 0.03
+  },
+  "sample_counts": {
+    "total_cases": 6,
+    "calibration_cases": 0,
+    "held_out_cases": 6,
+    "cases_with_fact_change_labels": 2,
+    "cases_without_discrepancy_edits": 4,
+    "source_clauses": 18,
+    "target_clauses": 18,
+    "gold_aligned_pairs": 16,
+    "gold_discrepancies": 3,
+    "gold_missing_clauses": 2,
+    "gold_extra_clauses": 2,
+    "ambiguous_pairs": 0
+  },
+  "alignment_metrics": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "gold_source_omissions": 2,
+    "detected_source_omissions": 1,
+    "omission_recall": 0.5,
+    "gold_extra_targets": 2,
+    "detected_extra_targets": 1,
+    "extra_target_recall": 0.5,
+    "uncertain_pairs": 1,
+    "segmentation_mismatch_cases": 0
+  },
+  "verification_metrics": {
+    "discrepancy": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8
+    },
+    "case_binary_discrepancy": {
+      "tp": 1,
+      "tn": 4,
+      "fp": 0,
+      "fn": 1,
+      "accuracy": 0.8333,
+      "no_discrepancy_false_positive_rate": 0.0
+    },
+    "exact_case_finding_set_accuracy": 0.6667,
+    "per_type_metrics": {
+      "AMOUNT_MISMATCH": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DATE_MISMATCH": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "ELIGIBILITY_MISMATCH": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "EXTRA_CLAUSE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "MISSING_CLAUSE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "NUMBER_MISMATCH": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      }
+    },
+    "review_required_outcomes": {
+      "non_ambiguous_review_count": 1,
+      "ambiguous_gold_count": 0,
+      "ambiguous_review_hits": 0,
+      "ambiguous_review_recall": null
+    }
+  },
+  "direction_metrics": {
+    "en->ta": {
+      "cases": 6,
+      "alignment": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "discrepancy": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "exact_case_finding_set_accuracy": 0.6667
+    }
+  },
+  "origin_metrics": {
+    "synthetic_public_notices": {
+      "cases": 6,
+      "alignment": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "discrepancy": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "exact_case_finding_set_accuracy": 0.6667
+    }
+  },
+  "failure_decomposition": {
+    "alignment_failure_count": 0,
+    "verification_failure_count": 1,
+    "alignment_failures": [],
+    "verification_failures": [
+      {
+        "case_id": "solar-rebate-eligibility",
+        "kind": "missed_discrepancy_on_aligned_pair",
+        "pair": [
+          1,
+          1
+        ],
+        "expected_type": "ELIGIBILITY_MISMATCH",
+        "source_text": "Only owner-occupiers qualify for the solar rebate.",
+        "target_text": "தங்கள் சொந்த வீட்டில் வசிப்பவர்களும் வாடகைக்குக் குடியிருப்பவர்களும் சூரிய மின்சார மானியத்தைப் பெறத் தகுதியுடையவர்கள்."
+      }
+    ]
+  },
+  "usage": {
+    "successful_batches": 6,
+    "prompt_tokens": 377,
+    "total_tokens": 377,
+    "cost": 0.037700000000000004
+  },
+  "elapsed_ms": 3490.03,
+  "limitations": [
+    "Document-level hybrid metrics measure the full alignment + verification pipeline and are distinct from isolated paired-clause benchmarks.",
+    "Deterministic verification runs only on confidently matched pairs; upstream alignment omissions/uncertainty propagate into missed discrepancies and are broken out under failure_decomposition.",
+    "Authored synthetic datasets remain subject to independent bilingual review and cover only annotated ground-truth directions/domains."
+  ],
+  "measured_at": "2026-12-17T13:02:45.202836+00:00"
+}

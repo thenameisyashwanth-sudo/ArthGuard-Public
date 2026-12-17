@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: arthguard-api
+    runtime: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.5
+      - key: BHARATGEN_API_KEY
+        sync: false
+      - key: BHARATGEN_BASE_URL
+        value: https://api-3cf4b59f.bharatgen.com/v1
+      - key: BHARATGEN_MODEL
+        value: param2-embedding
+      - key: ARTHGUARD_FRONTEND_ORIGIN
+        sync: false

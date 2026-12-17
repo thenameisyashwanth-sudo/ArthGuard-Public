@@ -1,0 +1,22 @@
+{
+  "status": "pending",
+  "task": "verification",
+  "dataset_id": "arthguard-v2-verification-heldout",
+  "sample_counts": {
+    "total_cases": 0,
+    "calibration_cases": 0,
+    "held_out_cases": 0,
+    "ambiguous_cases": 0
+  },
+  "calibration_description": "Pending Hariprasad's labelled bilingual dataset and measured Param 2 cosine scores.",
+  "held_out_description": "No --input dataset supplied; awaiting labelled bilingual held-out pairs.",
+  "methods": [],
+  "per_type_counts": {},
+  "per_type_metrics": {},
+  "ambiguous_review_recall": null,
+  "limitations": [
+    "Evaluation pending: no labelled held-out dataset or measured Param 2 scores have been supplied yet.",
+    "Synthetic unit tests in backend/tests/test_verification.py are excluded from held-out benchmark scores."
+  ],
+  "measured_at": "2026-12-17T05:26:35.236571+00:00"
+}

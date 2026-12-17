@@ -1,0 +1,22 @@
+[
+  {
+    "case_id": "example-001",
+    "document_id": "doc-template-01",
+    "split": "held_out",
+    "category": "amount",
+    "source_text": "The annual scholarship is Rs. 50,000.",
+    "target_text": "வருடாந்திர உதவித்தொகை ரூ. 5,000 ஆகும்.",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "expected_finding_types": ["AMOUNT_MISMATCH"],
+    "expected_finding_type": "AMOUNT_MISMATCH",
+    "expected_review_required": false,
+    "is_ambiguous": false,
+    "rationale": "Annual scholarship differs (50000 INR vs 5000 INR).",
+    "synthetic": true,
+    "bilingual_review_status": "pending_manual_tamil_review",
+    "embedding_similarity": null,
+    "lexical_similarity": null
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "evaluation_scope": "standalone_deterministic_verifier",
+  "note": "Standalone deterministic verification metrics only (verify_pair + classify_rights). Must NOT be presented as end-to-end Param 2 hybrid alignment performance.",
+  "dataset_id": "arthguard-v2-y2-3-regression-16",
+  "dataset_validation": {
+    "total_cases": 16,
+    "duplicate_case_ids": [],
+    "duplicate_pairs": [],
+    "calibration_document_count": 0,
+    "held_out_document_count": 16,
+    "split_document_overlap": [],
+    "is_clean": true
+  },
+  "splits": {
+    "calibration": null,
+    "held_out": {
+      "sample_counts": {
+        "total_cases": 16,
+        "non_ambiguous_cases": 13,
+        "equivalent_cases": 8,
+        "ambiguous_cases": 3
+      },
+      "binary_discrepancy_metrics": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "exact_finding_set_accuracy_non_ambiguous": 1.0,
+      "exact_finding_set_accuracy_all": 1.0,
+      "equivalent_pair_confirmed_fp_rate": 0.0,
+      "equivalent_pair_review_overflag_rate": 0.0,
+      "ambiguous_case_review_detection_rate": 1.0,
+      "ambiguous_case_confirmed_fp_count": 0,
+      "per_finding_type_metrics": {
+        "AMOUNT_MISMATCH": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "DATE_MISMATCH": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "ELIGIBILITY_MISMATCH": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "NUMBER_MISMATCH": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "category_metrics": {
+        "ambiguous": {
+          "total": 2,
+          "exact_matches": 2,
+          "exact_finding_set_accuracy": 1.0,
+          "review_required_count": 2,
+          "review_detection_rate": 1.0,
+          "confirmed_discrepancy_fp_count": 0
+        },
+        "equivalent": {
+          "total": 8,
+          "exact_matches": 8,
+          "exact_finding_set_accuracy": 1.0,
+          "review_required_count": 0,
+          "confirmed_discrepancy_fp_rate": 0.0,
+          "review_overflag_rate": 0.0
+        },
+        "number": {
+          "total": 6,
+          "exact_matches": 6,
+          "exact_finding_set_accuracy": 1.0,
+          "review_required_count": 1,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "latency_ms": 10.69
+    }
+  },
+  "comparison_baselines": {
+    "lexical_baseline": {
+      "status": "pending",
+      "reason": "Awaiting lexical token-overlap baseline scores."
+    },
+    "param2_embedding_only": {
+      "status": "pending",
+      "reason": "Awaiting measured BharatGen Param 2 cosine similarity scores."
+    },
+    "arthguard_hybrid_end_to_end": {
+      "status": "pending",
+      "reason": "Pending integration with Hariprasad's Param 2 semantic alignment outputs."
+    }
+  },
+  "limitations": [
+    "All 16 cases are synthetic examples authored for evaluation; none represent official government notices.",
+    "Tamil examples carry bilingual_review_status='pending_manual_tamil_review' until independent human validation.",
+    "Standalone evaluation assumes matched clause pairs and does not measure upstream Param 2 alignment errors."
+  ],
+  "measured_at": "2026-12-17T06:33:34.144577+00:00"
+}

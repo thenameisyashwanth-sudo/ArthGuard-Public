@@ -1,0 +1,442 @@
+[
+  {
+    "case_id": "reg-int-01",
+    "document_id": "reg-doc-01",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "District quota permits a maximum batch of 120.",
+    "target_text": "மாவட்ட ஒதுக்கீட்டில் அதிகபட்ச தொகுப்பு எண்ணிக்கை 90.",
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "expected_review_required": false,
+    "predicted_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "120",
+        "target_value": "90",
+        "explanation": "Comparable numerical value differs (120 vs 90); confirm the original figures.",
+        "rights_impact": null
+      }
+    ],
+    "predicted_rights_impacts": [
+      null
+    ],
+    "predicted_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Sentence-final integers 120 vs 90 before periods."
+  },
+  {
+    "case_id": "reg-int-02",
+    "document_id": "reg-doc-02",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Total registered candidates reached 2,400.",
+    "target_text": "மொத்தம் பதிவு செய்த விண்ணப்பதாரர்கள் 2,400.",
+    "expected_finding_types": [],
+    "expected_review_required": false,
+    "predicted_findings": [],
+    "predicted_rights_impacts": [],
+    "predicted_finding_types": [],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Equivalent sentence-final thousands-grouped integer 2,400."
+  },
+  {
+    "case_id": "reg-dec-01",
+    "document_id": "reg-doc-03",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Required minimum grade point average is 7.2.",
+    "target_text": "தேவையான குறைந்தபட்ச தரப் புள்ளி சராசரி 8.2.",
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "expected_review_required": false,
+    "predicted_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "7.2",
+        "target_value": "8.2",
+        "explanation": "Comparable numerical value differs (7.2 vs 8.2); confirm the original figures.",
+        "rights_impact": null
+      }
+    ],
+    "predicted_rights_impacts": [
+      null
+    ],
+    "predicted_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Sentence-final decimal 7.2 vs 8.2."
+  },
+  {
+    "case_id": "reg-ver-01",
+    "document_id": "reg-doc-04",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "general",
+    "source_text": "Mobile helpline app v3.2.1 supports offline forms.",
+    "target_text": "கைபேசி உதவி செயலி 3.2.1 இணையமில்லாப் படிவங்களை ஆதரிக்கிறது.",
+    "expected_finding_types": [],
+    "expected_review_required": false,
+    "predicted_findings": [],
+    "predicted_rights_impacts": [],
+    "predicted_finding_types": [],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Version string 3.2.1 must not produce spurious partial numbers."
+  },
+  {
+    "case_id": "reg-mask-01",
+    "document_id": "reg-doc-05",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Stipend of Rs. 8,500 is disbursed on March 10, 2027.",
+    "target_text": "மார்ச் 10, 2027 அன்று ரூ. 8,500 உதவித்தொகை வழங்கப்படும்.",
+    "expected_finding_types": [],
+    "expected_review_required": false,
+    "predicted_findings": [],
+    "predicted_rights_impacts": [],
+    "predicted_finding_types": [],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Masked currency and date must not emit duplicate bare numbers."
+  },
+  {
+    "case_id": "reg-sub-01",
+    "document_id": "reg-doc-06",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Recommended daily tablet dosage is 200 mg.",
+    "target_text": "பரிந்துரைக்கப்பட்ட தினசரி மாத்திரை அளவு 100 கிராம்.",
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "expected_review_required": true,
+    "predicted_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "200",
+        "target_value": "100 g",
+        "explanation": "Incompatible numerical units or contexts (count vs mass); manual review required rather than comparing across units.",
+        "rights_impact": null
+      }
+    ],
+    "predicted_rights_impacts": [
+      null
+    ],
+    "predicted_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "predicted_review_required": true,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Dosage must NOT trigger age; 200 count vs 100 g mass triggers unit review safely."
+  },
+  {
+    "case_id": "reg-sub-02",
+    "document_id": "reg-doc-07",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Adult syrup dosage is 15 ml.",
+    "target_text": "பெரியவர்களுக்கான மருந்து அளவு 30 மில்லி.",
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "expected_review_required": false,
+    "predicted_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "15 ml",
+        "target_value": "30 ml",
+        "explanation": "Comparable numerical value differs (15 ml vs 30 ml); confirm the original figures.",
+        "rights_impact": null
+      }
+    ],
+    "predicted_rights_impacts": [
+      null
+    ],
+    "predicted_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Dosage is not misclassified as age; 15 ml vs 30 ml is detected."
+  },
+  {
+    "case_id": "reg-sub-03",
+    "document_id": "reg-doc-08",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Refer to Annex Page 14.",
+    "target_text": "இணைப்பு பக்கம் 14 பார்க்கவும்.",
+    "expected_finding_types": [],
+    "expected_review_required": false,
+    "predicted_findings": [],
+    "predicted_rights_impacts": [],
+    "predicted_finding_types": [],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Page must not trigger age; equivalent page number 14."
+  },
+  {
+    "case_id": "reg-age-01",
+    "document_id": "reg-doc-09",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Maximum age limit for graduate trainees is 27 years.",
+    "target_text": "பட்டதாரி பயிற்சியாளர்களுக்கான அதிகபட்ச வயது வரம்பு 30 வயது.",
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "expected_review_required": false,
+    "predicted_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "27 years (age)",
+        "target_value": "30 years (age)",
+        "explanation": "Comparable numerical value differs (27 years (age) vs 30 years (age)); confirm the original figures.",
+        "rights_impact": null
+      }
+    ],
+    "predicted_rights_impacts": [
+      "ELIGIBILITY"
+    ],
+    "predicted_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Bounded intervening phrase 'for graduate trainees' binds age 27 vs 30."
+  },
+  {
+    "case_id": "reg-age-02",
+    "document_id": "reg-doc-10",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Age limit for differently abled applicants is between 18 and 40 years.",
+    "target_text": "மாற்றுத்திறனாளி விண்ணப்பதாரர்களுக்கான வயது வரம்பு 18 முதல் 40 ஆண்டுகள்.",
+    "expected_finding_types": [],
+    "expected_review_required": false,
+    "predicted_findings": [],
+    "predicted_rights_impacts": [],
+    "predicted_finding_types": [],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Equivalent age range with bounded intervening phrase and Tamil ஆண்டுகள்."
+  },
+  {
+    "case_id": "reg-age-03",
+    "document_id": "reg-doc-11",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Minimum age is 21, and candidates must hold 2 years of field service.",
+    "target_text": "குறைந்தபட்ச வயது 21, மேலும் 2 ஆண்டுகள் களப் பணி அனுபவம் வேண்டும்.",
+    "expected_finding_types": [],
+    "expected_review_required": false,
+    "predicted_findings": [],
+    "predicted_rights_impacts": [],
+    "predicted_finding_types": [],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Age cue must not leak across comma into '2 years of field service'."
+  },
+  {
+    "case_id": "reg-time-01",
+    "document_id": "reg-doc-12",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Outpatient clinic runs from 8 AM to 4 PM daily.",
+    "target_text": "புறநோயாளிகள் பிரிவு தினமும் காலை 8 மணி முதல் மாலை 4 மணி வரை செயல்படும்.",
+    "expected_finding_types": [],
+    "expected_review_required": false,
+    "predicted_findings": [],
+    "predicted_rights_impacts": [],
+    "predicted_finding_types": [],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Equivalent EN AM/PM and TA காலை/மாலை மணி clock-time window."
+  },
+  {
+    "case_id": "reg-time-02",
+    "document_id": "reg-doc-13",
+    "split": "held_out",
+    "category": "number",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Helpdesk closes at 6 PM.",
+    "target_text": "உதவி மையம் மாலை 5 மணிக்கு மூடப்படும்.",
+    "expected_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "expected_review_required": false,
+    "predicted_findings": [
+      {
+        "type": "NUMBER_MISMATCH",
+        "severity": "medium",
+        "source_value": "18:00",
+        "target_value": "17:00",
+        "explanation": "Comparable numerical value differs (18:00 vs 17:00); confirm the original figures.",
+        "rights_impact": null
+      }
+    ],
+    "predicted_rights_impacts": [
+      null
+    ],
+    "predicted_finding_types": [
+      "NUMBER_MISMATCH"
+    ],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Clock-time mismatch 18:00 vs 17:00."
+  },
+  {
+    "case_id": "reg-time-03",
+    "document_id": "reg-doc-14",
+    "split": "held_out",
+    "category": "equivalent",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Written test lasts 3 hours.",
+    "target_text": "எழுத்துத் தேர்வு 3 மணி நேரம் நடைபெறும்.",
+    "expected_finding_types": [],
+    "expected_review_required": false,
+    "predicted_findings": [],
+    "predicted_rights_impacts": [],
+    "predicted_finding_types": [],
+    "predicted_review_required": false,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Explicit Tamil duration 'மணி நேரம்' matches English hours."
+  },
+  {
+    "case_id": "reg-time-04",
+    "document_id": "reg-doc-15",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "government",
+    "source_text": "Gate inspection takes place at 7 AM.",
+    "target_text": "நுழைவாயில் ஆய்வு 7 மணிக்கு நடைபெறும்.",
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "expected_review_required": true,
+    "predicted_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "07:00",
+        "target_value": "ambiguous_time:7 மணிக்கு",
+        "explanation": "Ambiguous time expression (e.g., bare Tamil 'மணி' without duration or meridiem cue) requires human review rather than guessing clock time vs hours.",
+        "rights_impact": null
+      }
+    ],
+    "predicted_rights_impacts": [
+      null
+    ],
+    "predicted_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "predicted_review_required": true,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Bare Tamil '7 மணிக்கு' without meridiem or duration cue must trigger REVIEW_REQUIRED."
+  },
+  {
+    "case_id": "reg-time-05",
+    "document_id": "reg-doc-16",
+    "split": "held_out",
+    "category": "ambiguous",
+    "source_language": "en",
+    "target_language": "ta",
+    "document_type": "general",
+    "source_text": "Maintenance outage lasts 4 hours.",
+    "target_text": "பராமரிப்பு பணி 4 மணிக்கு நடைபெறும்.",
+    "expected_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "expected_review_required": true,
+    "predicted_findings": [
+      {
+        "type": "REVIEW_REQUIRED",
+        "severity": "info",
+        "source_value": "4 hours",
+        "target_value": "ambiguous_time:4 மணிக்கு",
+        "explanation": "Ambiguous time expression (e.g., bare Tamil 'மணி' without duration or meridiem cue) requires human review rather than guessing clock time vs hours.",
+        "rights_impact": null
+      }
+    ],
+    "predicted_rights_impacts": [
+      null
+    ],
+    "predicted_finding_types": [
+      "REVIEW_REQUIRED"
+    ],
+    "predicted_review_required": true,
+    "exact_match": true,
+    "outcome": "exact_match",
+    "rationale": "Bare Tamil '4 மணிக்கு' must not be assumed to mean 4 hours duration."
+  }
+]

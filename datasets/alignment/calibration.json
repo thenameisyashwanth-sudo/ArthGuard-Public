@@ -1,0 +1,207 @@
+{
+  "dataset_id": "arthguard-synthetic-en-ta-v1-calibration",
+  "split": "calibration",
+  "provenance": {
+    "origin": "Bilingual synthetic public notices authored for this evaluation",
+    "synthetic": true,
+    "source_language": "en",
+    "target_language": "ta",
+    "label_review": "Manually specified from the authored pairs and controlled edits. Independent bilingual review pending."
+  },
+  "held_out_description": "Calibration groups only, for exploratory threshold selection.",
+  "calibration_description": "Library membership, workshop registration and seed distribution are reserved for calibration. Thresholds have not been fitted.",
+  "calibration_group_ids": [],
+  "cases": [
+    {
+      "case_id": "library-membership-faithful",
+      "group_id": "library-membership",
+      "source_title": "Library membership",
+      "target_title": "Library membership (faithful)",
+      "scenario_tags": [
+        "faithful_translation"
+      ],
+      "source_clauses": [
+        "Library membership is free for residents.",
+        "The reading room opens at 9 a.m.",
+        "Members may borrow books for fourteen days."
+      ],
+      "target_clauses": [
+        "குடியிருப்பாளர்களுக்கு நூலக உறுப்பினர் சேர்க்கை இலவசம்.",
+        "வாசிப்பு அறை காலை 9 மணிக்குத் திறக்கும்.",
+        "உறுப்பினர்கள் புத்தகங்களைப் பதினான்கு நாட்களுக்கு இரவல் பெறலாம்."
+      ],
+      "matches": [
+        [1, 1],
+        [2, 2],
+        [3, 3]
+      ],
+      "missing_source_clauses": [],
+      "extra_target_clauses": [],
+      "fact_changes": []
+    },
+    {
+      "case_id": "library-membership-reordered",
+      "group_id": "library-membership",
+      "source_title": "Library membership",
+      "target_title": "Library membership (reordered)",
+      "scenario_tags": [
+        "faithful_translation",
+        "reordered"
+      ],
+      "source_clauses": [
+        "Library membership is free for residents.",
+        "The reading room opens at 9 a.m.",
+        "Members may borrow books for fourteen days."
+      ],
+      "target_clauses": [
+        "உறுப்பினர்கள் புத்தகங்களைப் பதினான்கு நாட்களுக்கு இரவல் பெறலாம்.",
+        "குடியிருப்பாளர்களுக்கு நூலக உறுப்பினர் சேர்க்கை இலவசம்.",
+        "வாசிப்பு அறை காலை 9 மணிக்குத் திறக்கும்."
+      ],
+      "matches": [
+        [1, 2],
+        [2, 3],
+        [3, 1]
+      ],
+      "missing_source_clauses": [],
+      "extra_target_clauses": [],
+      "fact_changes": []
+    },
+    {
+      "case_id": "workshop-registration-missing-extra",
+      "group_id": "workshop-registration",
+      "source_title": "Workshop registration",
+      "target_title": "Workshop registration (missing-extra)",
+      "scenario_tags": [
+        "missing",
+        "extra"
+      ],
+      "source_clauses": [
+        "The workshop fee is INR 500.",
+        "Registration closes on March 10, 2027.",
+        "Participants must bring a notebook."
+      ],
+      "target_clauses": [
+        "பயிலரங்கக் கட்டணம் ரூ. 500.",
+        "பதிவு 2027 மார்ச் 10 அன்று முடிவடையும்.",
+        "மதிய உணவு வழங்கப்படும்."
+      ],
+      "matches": [
+        [1, 1],
+        [2, 2]
+      ],
+      "missing_source_clauses": [
+        3
+      ],
+      "extra_target_clauses": [
+        3
+      ],
+      "fact_changes": []
+    },
+    {
+      "case_id": "workshop-registration-amount-date",
+      "group_id": "workshop-registration",
+      "source_title": "Workshop registration",
+      "target_title": "Workshop registration (amount-date)",
+      "scenario_tags": [
+        "amount_change",
+        "date_change"
+      ],
+      "source_clauses": [
+        "The workshop fee is INR 500.",
+        "Registration closes on March 10, 2027.",
+        "Participants must bring a notebook."
+      ],
+      "target_clauses": [
+        "பயிலரங்கக் கட்டணம் ரூ. 750.",
+        "பதிவு 2027 மார்ச் 12 அன்று முடிவடையும்.",
+        "பங்கேற்பாளர்கள் ஒரு குறிப்பேட்டைக் கொண்டு வர வேண்டும்."
+      ],
+      "matches": [
+        [1, 1],
+        [2, 2],
+        [3, 3]
+      ],
+      "missing_source_clauses": [],
+      "extra_target_clauses": [],
+      "fact_changes": [
+        {
+          "source": 1,
+          "target": 1,
+          "type": "amount",
+          "source_value": "INR 500",
+          "target_value": "INR 750"
+        },
+        {
+          "source": 2,
+          "target": 2,
+          "type": "date",
+          "source_value": "2027-03-10",
+          "target_value": "2027-03-12"
+        }
+      ]
+    },
+    {
+      "case_id": "seed-distribution-eligibility",
+      "group_id": "seed-distribution",
+      "source_title": "Seed distribution",
+      "target_title": "Seed distribution (eligibility)",
+      "scenario_tags": [
+        "eligibility_change"
+      ],
+      "source_clauses": [
+        "Tenant farmers are eligible for seed kits.",
+        "Collect the kits at the cooperative office.",
+        "Bring a copy of your identity card."
+      ],
+      "target_clauses": [
+        "குத்தகை விவசாயிகள் விதைப் பொதிகளைப் பெறத் தகுதியற்றவர்கள்.",
+        "கூட்டுறவு அலுவலகத்தில் விதைப் பொதிகளைப் பெற்றுக்கொள்ளுங்கள்.",
+        "உங்கள் அடையாள அட்டையின் நகலைக் கொண்டு வாருங்கள்."
+      ],
+      "matches": [
+        [1, 1],
+        [2, 2],
+        [3, 3]
+      ],
+      "missing_source_clauses": [],
+      "extra_target_clauses": [],
+      "fact_changes": [
+        {
+          "source": 1,
+          "target": 1,
+          "type": "eligibility",
+          "source_value": "Tenant farmers are eligible",
+          "target_value": "Tenant farmers are ineligible"
+        }
+      ]
+    },
+    {
+      "case_id": "seed-distribution-missing",
+      "group_id": "seed-distribution",
+      "source_title": "Seed distribution",
+      "target_title": "Seed distribution (missing)",
+      "scenario_tags": [
+        "missing"
+      ],
+      "source_clauses": [
+        "Tenant farmers are eligible for seed kits.",
+        "Collect the kits at the cooperative office.",
+        "Bring a copy of your identity card."
+      ],
+      "target_clauses": [
+        "குத்தகை விவசாயிகள் விதைப் பொதிகளைப் பெறத் தகுதியுடையவர்கள்.",
+        "உங்கள் அடையாள அட்டையின் நகலைக் கொண்டு வாருங்கள்."
+      ],
+      "matches": [
+        [1, 1],
+        [3, 2]
+      ],
+      "missing_source_clauses": [
+        2
+      ],
+      "extra_target_clauses": [],
+      "fact_changes": []
+    }
+  ]
+}
